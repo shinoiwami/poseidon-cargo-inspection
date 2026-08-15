@@ -1,0 +1,365 @@
+{
+  "history": [
+    {
+      "epoch": 0,
+      "map": {
+        "AP": 0.16934537941108269,
+        "AP50": 0.188851812621469,
+        "AP75": 0.188851812621469,
+        "AP_small": -1.0,
+        "AP_medium": 0.0,
+        "AP_large": 0.2092788385981455,
+        "AR1": 0.22648809523809527,
+        "AR10": 0.23125,
+        "AR100": 0.23125,
+        "AR_small": -1.0,
+        "AR_medium": 0.0,
+        "AR_large": 0.2775
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch0.pt"
+    },
+    {
+      "epoch": 10,
+      "map": {
+        "AP": 0.47834295838008717,
+        "AP50": 0.5677067706770677,
+        "AP75": 0.5677067706770677,
+        "AP_small": -1.0,
+        "AP_medium": 0.46016030174446015,
+        "AP_large": 0.5060518540865075,
+        "AR1": 0.5250450937950937,
+        "AR10": 0.5298069985569985,
+        "AR100": 0.5298069985569985,
+        "AR_small": -1.0,
+        "AR_medium": 0.4666666666666667,
+        "AR_large": 0.555404761904762
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch10.pt"
+    },
+    {
+      "epoch": 15,
+      "map": {
+        "AP": 0.5022579490841405,
+        "AP50": 0.5916150621273307,
+        "AP75": 0.5916150621273307,
+        "AP_small": -1.0,
+        "AP_medium": 0.4497721200691498,
+        "AP_large": 0.5371316104057077,
+        "AR1": 0.5543244949494949,
+        "AR10": 0.5666260822510822,
+        "AR100": 0.5666260822510822,
+        "AR_small": -1.0,
+        "AR_medium": 0.4625,
+        "AR_large": 0.6009285714285715
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch15.pt"
+    },
+    {
+      "epoch": 20,
+      "map": {
+        "AP": 0.48746151126101617,
+        "AP50": 0.6017528218023268,
+        "AP75": 0.5954423006403204,
+        "AP_small": -1.0,
+        "AP_medium": 0.4377337733773377,
+        "AP_large": 0.5196964965727342,
+        "AR1": 0.5211688311688312,
+        "AR10": 0.5368434343434344,
+        "AR100": 0.5368434343434344,
+        "AR_small": -1.0,
+        "AR_medium": 0.4583333333333333,
+        "AR_large": 0.5661666666666667
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch20.pt"
+    },
+    {
+      "epoch": 25,
+      "map": {
+        "AP": 0.492991771704643,
+        "AP50": 0.5744758299359347,
+        "AP75": 0.5744758299359347,
+        "AP_small": -1.0,
+        "AP_medium": 0.20253025302530253,
+        "AP_large": 0.5361799297627855,
+        "AR1": 0.5345328282828282,
+        "AR10": 0.5502074314574316,
+        "AR100": 0.5502074314574316,
+        "AR_small": -1.0,
+        "AR_medium": 0.21666666666666667,
+        "AR_large": 0.5989761904761904
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch25.pt"
+    },
+    {
+      "epoch": 30,
+      "map": {
+        "AP": 0.5400280615286803,
+        "AP50": 0.6352963421342135,
+        "AP75": 0.6252848499135628,
+        "AP_small": -1.0,
+        "AP_medium": 0.49159515951595156,
+        "AP_large": 0.5726635064605362,
+        "AR1": 0.5640665584415584,
+        "AR10": 0.5705781024531026,
+        "AR100": 0.5705781024531026,
+        "AR_small": -1.0,
+        "AR_medium": 0.49583333333333335,
+        "AR_large": 0.6037619047619047
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch30.pt"
+    },
+    {
+      "epoch": 35,
+      "map": {
+        "AP": 0.5060137703330773,
+        "AP50": 0.5991319003695241,
+        "AP75": 0.5946314503245196,
+        "AP_small": -1.0,
+        "AP_medium": 0.48779702970297034,
+        "AP_large": 0.5395171717721222,
+        "AR1": 0.5759623015873016,
+        "AR10": 0.5819146825396826,
+        "AR100": 0.5819146825396826,
+        "AR_small": -1.0,
+        "AR_medium": 0.49583333333333335,
+        "AR_large": 0.619547619047619
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch35.pt"
+    },
+    {
+      "epoch": 40,
+      "map": {
+        "AP": 0.5079314957594661,
+        "AP50": 0.6028186541181589,
+        "AP75": 0.5962560747833024,
+        "AP_small": -1.0,
+        "AP_medium": 0.44570957095709574,
+        "AP_large": 0.5415583846846224,
+        "AR1": 0.5664989177489177,
+        "AR10": 0.5737409812409813,
+        "AR100": 0.5737409812409813,
+        "AR_small": -1.0,
+        "AR_medium": 0.4583333333333333,
+        "AR_large": 0.6112619047619048
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch40.pt"
+    },
+    {
+      "epoch": 45,
+      "map": {
+        "AP": 0.5202967961631327,
+        "AP50": 0.6100568390172351,
+        "AP75": 0.6050454003733706,
+        "AP_small": -1.0,
+        "AP_medium": 0.47307480748074804,
+        "AP_large": 0.5559524650267225,
+        "AR1": 0.5660055916305917,
+        "AR10": 0.5766477272727273,
+        "AR100": 0.5766477272727273,
+        "AR_small": -1.0,
+        "AR_medium": 0.4791666666666667,
+        "AR_large": 0.6185
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch45.pt"
+    },
+    {
+      "epoch": 5,
+      "map": {
+        "AP": 0.44572549219207636,
+        "AP50": 0.5456842559255926,
+        "AP75": 0.5456842559255926,
+        "AP_small": -1.0,
+        "AP_medium": 0.44107024988213106,
+        "AP_large": 0.46505382406372503,
+        "AR1": 0.4742622655122655,
+        "AR10": 0.48411075036075035,
+        "AR100": 0.48411075036075035,
+        "AR_small": -1.0,
+        "AR_medium": 0.4583333333333333,
+        "AR_large": 0.5035238095238096
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch5.pt"
+    },
+    {
+      "epoch": 50,
+      "map": {
+        "AP": 0.5651650045956976,
+        "AP50": 0.6562700912948438,
+        "AP75": 0.6488443487205864,
+        "AP_small": -1.0,
+        "AP_medium": 0.45634763476347634,
+        "AP_large": 0.6045440258311545,
+        "AR1": 0.58254329004329,
+        "AR10": 0.5886580086580087,
+        "AR100": 0.5886580086580087,
+        "AR_small": -1.0,
+        "AR_medium": 0.4666666666666667,
+        "AR_large": 0.6275714285714286
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch50.pt"
+    },
+    {
+      "epoch": 55,
+      "map": {
+        "AP": 0.5492139174998086,
+        "AP50": 0.6343967730106345,
+        "AP75": 0.6277136046938027,
+        "AP_small": -1.0,
+        "AP_medium": 0.45738173817381744,
+        "AP_large": 0.5865344237720476,
+        "AR1": 0.5722934704184705,
+        "AR10": 0.5840791847041847,
+        "AR100": 0.5840791847041847,
+        "AR_small": -1.0,
+        "AR_medium": 0.4625,
+        "AR_large": 0.6226904761904762
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch55.pt"
+    },
+    {
+      "epoch": 60,
+      "map": {
+        "AP": 0.5355521861709981,
+        "AP50": 0.6302431284795146,
+        "AP75": 0.6241283503350334,
+        "AP_small": -1.0,
+        "AP_medium": 0.47547540468332544,
+        "AP_large": 0.5751528652865286,
+        "AR1": 0.5785885642135642,
+        "AR10": 0.5935957792207792,
+        "AR100": 0.5935957792207792,
+        "AR_small": -1.0,
+        "AR_medium": 0.4875,
+        "AR_large": 0.6364285714285715
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch60.pt"
+    },
+    {
+      "epoch": 65,
+      "map": {
+        "AP": 0.5548345104656986,
+        "AP50": 0.6412410288647913,
+        "AP75": 0.6412410288647913,
+        "AP_small": -1.0,
+        "AP_medium": 0.4392555922258892,
+        "AP_large": 0.5998926909174435,
+        "AR1": 0.5899278499278499,
+        "AR10": 0.6030230880230879,
+        "AR100": 0.6030230880230879,
+        "AR_small": -1.0,
+        "AR_medium": 0.4583333333333333,
+        "AR_large": 0.6473095238095236
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch65.pt"
+    },
+    {
+      "epoch": 70,
+      "map": {
+        "AP": 0.5565554769762691,
+        "AP50": 0.6409550330033003,
+        "AP75": 0.6409550330033003,
+        "AP_small": -1.0,
+        "AP_medium": 0.447483498349835,
+        "AP_large": 0.5945348892032061,
+        "AR1": 0.578727453102453,
+        "AR10": 0.588648088023088,
+        "AR100": 0.588648088023088,
+        "AR_small": -1.0,
+        "AR_medium": 0.45416666666666666,
+        "AR_large": 0.6303095238095239
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch70.pt"
+    },
+    {
+      "epoch": 75,
+      "map": {
+        "AP": 0.5127928159116278,
+        "AP50": 0.5976072607260726,
+        "AP75": 0.5976072607260726,
+        "AP_small": -1.0,
+        "AP_medium": 0.4503300330033003,
+        "AP_large": 0.5403638852896278,
+        "AR1": 0.5678607503607505,
+        "AR10": 0.5771861471861472,
+        "AR100": 0.5771861471861472,
+        "AR_small": -1.0,
+        "AR_medium": 0.4583333333333333,
+        "AR_large": 0.6152142857142856
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch75.pt"
+    },
+    {
+      "epoch": 80,
+      "map": {
+        "AP": 0.5507499601837473,
+        "AP50": 0.6377388608824253,
+        "AP75": 0.6344314788621718,
+        "AP_small": -1.0,
+        "AP_medium": 0.4838873173031589,
+        "AP_large": 0.5872536513266712,
+        "AR1": 0.5802498196248196,
+        "AR10": 0.5909280303030303,
+        "AR100": 0.5909280303030303,
+        "AR_small": -1.0,
+        "AR_medium": 0.4875,
+        "AR_large": 0.6325
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch80.pt"
+    },
+    {
+      "epoch": 85,
+      "map": {
+        "AP": 0.5719665789300326,
+        "AP50": 0.6636282115606519,
+        "AP75": 0.6552695325554964,
+        "AP_small": -1.0,
+        "AP_medium": 0.45170517051705167,
+        "AP_large": 0.6124216866095142,
+        "AR1": 0.5875604256854258,
+        "AR10": 0.5986354617604618,
+        "AR100": 0.5986354617604618,
+        "AR_small": -1.0,
+        "AR_medium": 0.45416666666666666,
+        "AR_large": 0.6434761904761903
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch85.pt"
+    },
+    {
+      "epoch": 90,
+      "map": {
+        "AP": 0.562899122558776,
+        "AP50": 0.6537862119545288,
+        "AP75": 0.6432107496463932,
+        "AP_small": -1.0,
+        "AP_medium": 0.45420832559446417,
+        "AP_large": 0.6009731679211877,
+        "AR1": 0.5798097041847041,
+        "AR10": 0.5915656565656566,
+        "AR100": 0.5915656565656566,
+        "AR_small": -1.0,
+        "AR_medium": 0.4666666666666667,
+        "AR_large": 0.6313333333333334
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch90.pt"
+    },
+    {
+      "epoch": 95,
+      "map": {
+        "AP": 0.5638886743527832,
+        "AP50": 0.6487722490197738,
+        "AP75": 0.6380920143296381,
+        "AP_small": -1.0,
+        "AP_medium": 0.4531811514484781,
+        "AP_large": 0.6026813664882971,
+        "AR1": 0.5780185786435788,
+        "AR10": 0.5853598484848486,
+        "AR100": 0.5853598484848486,
+        "AR_small": -1.0,
+        "AR_medium": 0.4625,
+        "AR_large": 0.6245
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final200_yolo26m\\weights\\epoch95.pt"
+    }
+  ],
+  "best_epoch": 85
+}
