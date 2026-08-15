@@ -1,0 +1,41 @@
+{
+  "history": [
+    {
+      "epoch": 0,
+      "map": {
+        "AP": 0.03758709204253758,
+        "AP50": 0.08617528419508616,
+        "AP75": 0.030069673634030066,
+        "AP_small": -1.0,
+        "AP_medium": 0.0,
+        "AP_large": 0.04832626119754832,
+        "AR1": 0.05111111111111111,
+        "AR10": 0.05111111111111111,
+        "AR100": 0.05111111111111111,
+        "AR_small": -1.0,
+        "AR_medium": 0.0,
+        "AR_large": 0.06571428571428571
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\probe_checkpoint\\weights\\epoch0.pt"
+    },
+    {
+      "epoch": 2,
+      "map": {
+        "AP": 0.1278327832783278,
+        "AP50": 0.14118078474514115,
+        "AP75": 0.14118078474514115,
+        "AP_small": -1.0,
+        "AP_medium": 0.29999999999999993,
+        "AP_large": 0.05367751060820368,
+        "AR1": 0.14222222222222222,
+        "AR10": 0.14222222222222222,
+        "AR100": 0.14222222222222222,
+        "AR_small": -1.0,
+        "AR_medium": 0.3,
+        "AR_large": 0.054285714285714284
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\probe_checkpoint\\weights\\epoch2.pt"
+    }
+  ],
+  "best_epoch": 2
+}

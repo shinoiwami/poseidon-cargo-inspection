@@ -1,0 +1,23 @@
+{
+  "history": [
+    {
+      "epoch": 2,
+      "map": {
+        "AP": 0.24600171128223933,
+        "AP50": 0.45325754797701995,
+        "AP75": 0.1759075907590759,
+        "AP_small": -1.0,
+        "AP_medium": 0.43333333333333324,
+        "AP_large": 0.22701454839361485,
+        "AR1": 0.2796296296296296,
+        "AR10": 0.33555555555555555,
+        "AR100": 0.33555555555555555,
+        "AR_small": -1.0,
+        "AR_medium": 0.43333333333333335,
+        "AR_large": 0.3385714285714286
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\probe2\\weights_epoch2.pt"
+    }
+  ],
+  "best_epoch": 2
+}
