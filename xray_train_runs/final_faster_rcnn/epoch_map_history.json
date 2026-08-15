@@ -1,0 +1,113 @@
+{
+  "history": [
+    {
+      "epoch": 5,
+      "map": {
+        "AP": 0.40836083608360835,
+        "AP50": 0.5568390172350568,
+        "AP75": 0.5018335166850018,
+        "AP_small": -1.0,
+        "AP_medium": 0.3999999999999999,
+        "AP_large": 0.4297972654408298,
+        "AR1": 0.4411111111111111,
+        "AR10": 0.4788888888888889,
+        "AR100": 0.4788888888888889,
+        "AR_small": -1.0,
+        "AR_medium": 0.5333333333333333,
+        "AR_large": 0.5014285714285714
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final_faster_rcnn\\weights_epoch5.pt"
+    },
+    {
+      "epoch": 10,
+      "map": {
+        "AP": 0.4941662737702342,
+        "AP50": 0.5816124469589815,
+        "AP75": 0.5816124469589815,
+        "AP_small": -1.0,
+        "AP_medium": 0.4499999999999999,
+        "AP_large": 0.5098161244695898,
+        "AR1": 0.532962962962963,
+        "AR10": 0.5729629629629629,
+        "AR100": 0.5729629629629629,
+        "AR_small": -1.0,
+        "AR_medium": 0.6,
+        "AR_large": 0.608095238095238
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final_faster_rcnn\\weights_epoch10.pt"
+    },
+    {
+      "epoch": 15,
+      "map": {
+        "AP": 0.4328932893289329,
+        "AP50": 0.5335533553355335,
+        "AP75": 0.5335533553355335,
+        "AP_small": -1.0,
+        "AP_medium": 0.4499999999999999,
+        "AP_large": 0.4063649222065064,
+        "AR1": 0.4388888888888889,
+        "AR10": 0.4788888888888888,
+        "AR100": 0.4788888888888888,
+        "AR_small": -1.0,
+        "AR_medium": 0.6,
+        "AR_large": 0.4228571428571428
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final_faster_rcnn\\weights_epoch15.pt"
+    },
+    {
+      "epoch": 20,
+      "map": {
+        "AP": 0.46127612761276127,
+        "AP50": 0.5148514851485148,
+        "AP75": 0.5148514851485148,
+        "AP_small": -1.0,
+        "AP_medium": 0.4666666666666666,
+        "AP_large": 0.430975954738331,
+        "AR1": 0.47851851851851845,
+        "AR10": 0.4962962962962963,
+        "AR100": 0.4962962962962963,
+        "AR_small": -1.0,
+        "AR_medium": 0.6,
+        "AR_large": 0.4380952380952381
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final_faster_rcnn\\weights_epoch20.pt"
+    },
+    {
+      "epoch": 25,
+      "map": {
+        "AP": 0.46694169416941694,
+        "AP50": 0.5808580858085809,
+        "AP75": 0.5808580858085809,
+        "AP_small": -1.0,
+        "AP_medium": 0.3999999999999999,
+        "AP_large": 0.46683168316831686,
+        "AR1": 0.4546296296296296,
+        "AR10": 0.4983333333333333,
+        "AR100": 0.4983333333333333,
+        "AR_small": -1.0,
+        "AR_medium": 0.5333333333333333,
+        "AR_large": 0.4692857142857143
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final_faster_rcnn\\weights_epoch25.pt"
+    },
+    {
+      "epoch": 30,
+      "map": {
+        "AP": 0.4715621562156216,
+        "AP50": 0.5429042904290429,
+        "AP75": 0.5429042904290429,
+        "AP_small": -1.0,
+        "AP_medium": 0.4499999999999999,
+        "AP_large": 0.45608203677510606,
+        "AR1": 0.4674074074074074,
+        "AR10": 0.5148148148148147,
+        "AR100": 0.5148148148148147,
+        "AR_small": -1.0,
+        "AR_medium": 0.6,
+        "AR_large": 0.469047619047619
+      },
+      "checkpoint": "C:\\Users\\shino\\github\\202511_n\\poseidon-cargo-inspection\\xray_train_runs\\final_faster_rcnn\\weights_epoch30.pt"
+    }
+  ],
+  "best_epoch": 10
+}
