@@ -1,0 +1,40 @@
+# CLCXray（X線検査用ファインチューニング済みモデル）の生クラス名 -> 検査用ラベル/カテゴリのマッピング。
+# config/annotations.yaml（COCO語彙・学習前モデル用）とは別に、ファインチューニング後の
+# 12クラス語彙用として用意している。
+annotations:
+  blade:
+    label: "刃物(ブレード)"
+    category: "blade"
+  scissors:
+    label: "はさみ"
+    category: "blade"
+  knife:
+    label: "ナイフ"
+    category: "blade"
+  dagger:
+    label: "短剣"
+    category: "blade"
+  SwissArmyKnife:
+    label: "十徳ナイフ"
+    category: "blade"
+  PlasticBottle:
+    label: "ペットボトル"
+    category: "container"
+  Cans:
+    label: "缶"
+    category: "container"
+  VacuumCup:
+    label: "水筒"
+    category: "container"
+  GlassBottle:
+    label: "ガラス瓶"
+    category: "container"
+  CartonDrinks:
+    label: "紙パック飲料"
+    category: "container"
+  Tin:
+    label: "缶(ブリキ)"
+    category: "container"
+  SprayCans:
+    label: "スプレー缶"
+    category: "hazmat"

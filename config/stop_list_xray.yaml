@@ -1,0 +1,11 @@
+# CLCXray（X線検査用ファインチューニング済みモデル）の「止めるべきもの」リスト。
+# config/stop_list.yaml（COCO語彙用）と同じ方針: 危険度は暫定で一律1
+# （差をつける根拠がまだ無いため。将来ICAO Doc 10084等を参考に差をつける余地あり）。
+#
+# 液体容器(container カテゴリ: PlasticBottle/Cans/VacuumCup/GlassBottle/CartonDrinks/Tin)は、
+# 容器そのものは危険物ではないため対象外（config/stop_list.yamlのbottle/suitcase/handbagと
+# 同じ扱い）。スプレー缶(hazmat)は可燃性・高圧ガス物品として貨物輸送規制上の危険物に
+# 該当しうるため対象に含めている。
+stop_categories:
+  blade: 1
+  hazmat: 1

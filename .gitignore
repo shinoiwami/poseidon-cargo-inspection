@@ -10,6 +10,41 @@ data/
 *.pt
 *.pth
 *.onnx
+*.ckpt
+*.tfevents.*
+
+# Sample images and inspection outputs (local test artifacts)
+samples/*
+!samples/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# 学術ライセンス限定データセット（CLCXray等）。商用不可・再配布不可のため確実にgit管理外にする。
+# 入手元はdocs/data_sources.mdに記録済み。画像そのものはコミットせず、必要な人はそちらを参照して
+# 提供元（Google Drive/Baidu Cloud）から取得すること。
+xray_samples/
+xray_train/
+xray_train_yolo/
+
+# 予備バッチ（結果が悪かった時のための追加候補、まだ本番の学習セットに未合流）。
+# 上と同じ理由（学術ライセンス限定）に加え、一時フォルダのため対象外にする。
+xray_train_staging_*/
+
+# 学習フレームワーク(Ultralytics等)が自動生成する学習/検証バッチの可視化画像。
+# 統計グラフ(BoxF1_curve.png等)とは違い、これらはCLCXray実画像にバウンディングボックスを
+# 描画したモザイクそのものなので、生画像と同じ理由で対象外にする。
+xray_train_runs/**/train_batch*.jpg
+xray_train_runs/**/val_batch*_labels.jpg
+xray_train_runs/**/val_batch*_pred.jpg
+xray_train_runs/**/labels.jpg
+
+# pytest
+.pytest_cache/
+
+# Office文書（論文原稿・スライド・表計算等）。このリポジトリの管理対象外。
+*.docx
+*.pptx
+*.xlsx
 
 # Environment
 .env

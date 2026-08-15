@@ -1,0 +1,16 @@
+# 検知したら「要確認」として止めるラベル/カテゴリと、その危険度(danger_level)。
+# 優先度 = 危険度 × 検出信頼度 として、要確認一覧の並び順に使う。
+#
+# 危険度は暫定で一律 1（差をつける根拠がまだ無いため）。将来差をつける場合の参考として、
+# ICAO Doc 10084（航空保安マニュアル）には5グループの脅威分類があり、
+# Category 1=firearms(銃器)、Category 2=pointed/edged weapons(刃物・尖った物) と、
+# 数字が小さいほど高リスクとされる序列がある。これに準拠して重みを付ける余地がある
+# （例: firearms系=1.0, 刃物系=0.8 等）が、まだ社内で正式に採用したガイドラインではない。
+#
+# label は annotations.yaml の label 値、category は同 category 値と一致させる。
+# annotations.yaml に定義のない生クラス名も、ここに直接書けばそのままラベルとして照合される。
+stop_labels:
+  刃物: 1
+stop_categories:
+  blade: 1
+  blunt: 1

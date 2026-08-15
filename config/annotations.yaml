@@ -1,0 +1,25 @@
+# 検出モデルの生クラス名 -> 検査用ラベル/カテゴリのマッピング。
+# 現場での呼称や分類の変更は、コード修正不要でこのファイルの編集のみで反映される。
+# ここに定義のないクラスは、生クラス名をそのままラベルとし category: unclassified として扱う。
+annotations:
+  knife:
+    label: "刃物"
+    category: "blade"
+  scissors:
+    label: "はさみ"
+    category: "blade"
+  baseball bat:
+    label: "棒状凶器"
+    category: "blunt"
+  bottle:
+    label: "びん"
+    category: "container"
+  suitcase:
+    label: "スーツケース"
+    category: "container"
+  handbag:
+    label: "手荷物"
+    category: "container"
+  person:
+    label: "人物"
+    category: "other"
