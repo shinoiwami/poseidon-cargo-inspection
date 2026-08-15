@@ -1,0 +1,4345 @@
+{
+  "stage": "pre_finetune",
+  "1_solo": {
+    "YOLO26n": {
+      "model_size_mb": 5.287602424621582,
+      "latency_ms_trimmed_mean": 91.6996041778475,
+      "latency_ms_raw": [
+        339.63719999883324,
+        78.15119996666908,
+        102.94819995760918,
+        115.23029999807477,
+        108.3088000304997,
+        95.41770000942051,
+        87.57050009444356,
+        94.32430006563663,
+        160.72279994841665,
+        88.08599994517863,
+        90.759800048545,
+        76.72720006667078,
+        98.02220005076379,
+        124.81850001495332,
+        95.6839999416843,
+        80.00800001900643,
+        111.54950002674013,
+        76.99239999055862,
+        72.62980006635189,
+        81.33040007669479,
+        72.07620004191995,
+        113.79129998385906,
+        112.39739996381104,
+        73.66780005395412,
+        70.68709994200617,
+        66.70920003671199,
+        76.09620003495365,
+        93.0720999604091,
+        86.10239997506142,
+        91.92299994174391
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 3.7994791666666665,
+      "peak_memory_delta_mb_raw": [
+        9.91015625,
+        12.0703125,
+        8.23828125,
+        6.5546875,
+        6.78515625,
+        5.43359375,
+        6.3203125,
+        3.0859375,
+        23.81640625,
+        0.00390625,
+        6.09765625,
+        0.00390625,
+        8.625,
+        5.6171875,
+        5.01953125,
+        4.9921875,
+        3.515625,
+        0.00390625,
+        1.08203125,
+        0.00390625,
+        0.00390625,
+        2.49609375,
+        1.5078125,
+        1.828125,
+        0.00390625,
+        4.90234375,
+        0.00390625,
+        6.21875,
+        1.9921875,
+        0.859375
+      ],
+      "map": {
+        "AP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "AP_small": -1.0,
+        "AP_medium": 0.0,
+        "AP_large": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "AR_small": -1.0,
+        "AR_medium": 0.0,
+        "AR_large": 0.0
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [
+          {
+            "raw_class": "toaster",
+            "confidence": 0.3045228123664856,
+            "agreement": 1
+          }
+        ],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "handbag",
+            "confidence": 0.3138790428638458,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [],
+        "07_05_39_937.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.3077763319015503,
+            "agreement": 1
+          }
+        ],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.2989371716976166,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [],
+        "07_11_54_109.png": [],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "toilet",
+            "confidence": 0.4813588559627533,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [],
+        "07_16_10_859.png": [],
+        "07_18_31_296.png": [],
+        "07_18_35_843.png": [
+          {
+            "raw_class": "clock",
+            "confidence": 0.3090808689594269,
+            "agreement": 1
+          }
+        ],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "toilet",
+            "confidence": 0.4099128246307373,
+            "agreement": 1
+          }
+        ],
+        "07_20_56_703.png": [],
+        "07_22_27_687.png": [],
+        "07_22_34_546.png": [],
+        "07_24_01_046.png": [],
+        "07_24_27_343.png": [],
+        "07_26_31_015.png": [],
+        "07_27_15_531.png": [],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.6492931842803955,
+            "agreement": 1
+          },
+          {
+            "raw_class": "remote",
+            "confidence": 0.3194453716278076,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.3124755024909973,
+            "agreement": 1
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "toaster",
+            "confidence": 0.38478875160217285,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "toaster",
+            "confidence": 0.2551162838935852,
+            "agreement": 1
+          }
+        ],
+        "07_34_05_062.png": [],
+        "07_35_38_343.png": [],
+        "08_55_09_862.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.31131407618522644,
+            "agreement": 1
+          }
+        ],
+        "09_06_59_000.png": [],
+        "09_14_38_863.png": [],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "truck",
+            "confidence": 0.3316659927368164,
+            "agreement": 1
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.2948869466781616,
+            "agreement": 1
+          }
+        ]
+      }
+    },
+    "YOLO26s": {
+      "model_size_mb": 19.476628303527832,
+      "latency_ms_trimmed_mean": 156.82708749955054,
+      "latency_ms_raw": [
+        194.97519999276847,
+        138.33099999465048,
+        176.61080008838326,
+        174.68719999305904,
+        203.3100000116974,
+        187.6073000021279,
+        172.46909998357296,
+        133.54099995922297,
+        192.94580002315342,
+        133.63469997420907,
+        137.02160003595054,
+        117.03019996639341,
+        152.52140001393855,
+        167.42519999388605,
+        163.86800003238022,
+        169.10269996151328,
+        140.7073000445962,
+        133.95619997754693,
+        133.3532000426203,
+        131.3393999589607,
+        128.35959997028112,
+        202.55719998385757,
+        178.93860000185668,
+        151.1170999146998,
+        128.24599992018193,
+        128.1277999514714,
+        123.14179993700236,
+        190.24140003602952,
+        176.8050000537187,
+        171.02050001267344
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 30.97900390625,
+      "peak_memory_delta_mb_raw": [
+        31.3203125,
+        28.52734375,
+        48.5390625,
+        0.00390625,
+        50.05078125,
+        0.54296875,
+        40.59765625,
+        29.92578125,
+        45.8046875,
+        40.125,
+        40.71875,
+        27.79296875,
+        2.16796875,
+        42.515625,
+        44.703125,
+        0.00390625,
+        31.44140625,
+        11.58203125,
+        30.28125,
+        40.10546875,
+        29.8125,
+        42.26953125,
+        42.3984375,
+        12.390625,
+        1.52734375,
+        27.140625,
+        34.23828125,
+        34.65234375,
+        35.9609375,
+        41.30078125
+      ],
+      "map": {
+        "AP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "AP_small": -1.0,
+        "AP_medium": 0.0,
+        "AP_large": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "AR_small": -1.0,
+        "AR_medium": 0.0,
+        "AR_large": 0.0
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "handbag",
+            "confidence": 0.3189293146133423,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.714749813079834,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_937.png": [
+          {
+            "raw_class": "truck",
+            "confidence": 0.5891944766044617,
+            "agreement": 1
+          }
+        ],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.4015507400035858,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [],
+        "07_11_54_109.png": [],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.3657418191432953,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [
+          {
+            "raw_class": "bed",
+            "confidence": 0.2757730185985565,
+            "agreement": 1
+          }
+        ],
+        "07_16_10_859.png": [],
+        "07_18_31_296.png": [],
+        "07_18_35_843.png": [],
+        "07_18_40_531.png": [],
+        "07_20_56_703.png": [],
+        "07_22_27_687.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.3564283847808838,
+            "agreement": 1
+          }
+        ],
+        "07_22_34_546.png": [
+          {
+            "raw_class": "bed",
+            "confidence": 0.28471139073371887,
+            "agreement": 1
+          }
+        ],
+        "07_24_01_046.png": [
+          {
+            "raw_class": "kite",
+            "confidence": 0.39129117131233215,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.2774035930633545,
+            "agreement": 1
+          }
+        ],
+        "07_24_27_343.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.32921531796455383,
+            "agreement": 1
+          }
+        ],
+        "07_26_31_015.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.5170781016349792,
+            "agreement": 1
+          }
+        ],
+        "07_27_15_531.png": [],
+        "07_30_44_000.png": [],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "handbag",
+            "confidence": 0.3264816701412201,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.49944978952407837,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.25855404138565063,
+            "agreement": 1
+          }
+        ],
+        "07_34_05_062.png": [],
+        "07_35_38_343.png": [],
+        "08_55_09_862.png": [],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "person",
+            "confidence": 0.48736315965652466,
+            "agreement": 1
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.5967400074005127,
+            "agreement": 1
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.9039703607559204,
+            "agreement": 1
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.6846638321876526,
+            "agreement": 1
+          }
+        ]
+      }
+    },
+    "RF-DETR_Nano": {
+      "model_size_mb": 349.3187313079834,
+      "latency_ms_trimmed_mean": 204.11091665058242,
+      "latency_ms_raw": [
+        497.38009995780885,
+        226.490999921225,
+        258.6567000253126,
+        195.9202999714762,
+        193.85759998112917,
+        183.96109994500875,
+        222.15759998653084,
+        193.37960006669164,
+        195.63420000486076,
+        195.23509999271482,
+        189.26879996433854,
+        187.4648000812158,
+        195.42519992683083,
+        187.81620007939637,
+        195.0769000686705,
+        189.41719993017614,
+        220.72409989777952,
+        197.0390999922529,
+        191.45399995613843,
+        196.5968000004068,
+        195.11489989235997,
+        192.67300004139543,
+        233.10710000805557,
+        214.36540002468973,
+        221.66469995863736,
+        197.3106999648735,
+        197.2376999910921,
+        224.35070003848523,
+        252.4312000023201,
+        225.160300033167
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 4.843912760416667,
+      "peak_memory_delta_mb_raw": [
+        19.24609375,
+        10.33203125,
+        0.21875,
+        6.8984375,
+        8.11328125,
+        8.03515625,
+        7.890625,
+        6.93359375,
+        2.359375,
+        1.0234375,
+        6.9609375,
+        0.00390625,
+        0.00390625,
+        4.83203125,
+        1.23828125,
+        7.98046875,
+        16.54296875,
+        7.1796875,
+        1.01171875,
+        7.87890625,
+        0.00390625,
+        3.578125,
+        0.3125,
+        4.953125,
+        7.42578125,
+        0.28515625,
+        1.0390625,
+        9.5703125,
+        8.6171875,
+        1.91796875
+      ],
+      "map": {
+        "AP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "AP_small": -1.0,
+        "AP_medium": 0.0,
+        "AP_large": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "AR_small": -1.0,
+        "AR_medium": 0.0,
+        "AR_large": 0.0
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [
+          {
+            "raw_class": "bottle",
+            "confidence": 0.3943716585636139,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.33133870363235474,
+            "agreement": 1
+          }
+        ],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "bottle",
+            "confidence": 0.5910678505897522,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [
+          {
+            "raw_class": "mouse",
+            "confidence": 0.2538837194442749,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_937.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.48291170597076416,
+            "agreement": 1
+          }
+        ],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.47440922260284424,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.7034865021705627,
+            "agreement": 1
+          }
+        ],
+        "07_11_54_109.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.5431108474731445,
+            "agreement": 1
+          }
+        ],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.6294171810150146,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [
+          {
+            "raw_class": "laptop",
+            "confidence": 0.5903638005256653,
+            "agreement": 1
+          },
+          {
+            "raw_class": "teddy bear",
+            "confidence": 0.36829397082328796,
+            "agreement": 1
+          },
+          {
+            "raw_class": "laptop",
+            "confidence": 0.2810554802417755,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.2762026786804199,
+            "agreement": 1
+          }
+        ],
+        "07_16_10_859.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.8536180853843689,
+            "agreement": 1
+          }
+        ],
+        "07_18_31_296.png": [
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.3746451139450073,
+            "agreement": 1
+          }
+        ],
+        "07_18_35_843.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.2596657872200012,
+            "agreement": 1
+          }
+        ],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.538936197757721,
+            "agreement": 1
+          }
+        ],
+        "07_20_56_703.png": [
+          {
+            "raw_class": "handbag",
+            "confidence": 0.3095037341117859,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.2557342052459717,
+            "agreement": 1
+          }
+        ],
+        "07_22_27_687.png": [
+          {
+            "raw_class": "remote",
+            "confidence": 0.32344046235084534,
+            "agreement": 1
+          }
+        ],
+        "07_22_34_546.png": [
+          {
+            "raw_class": "handbag",
+            "confidence": 0.4760635793209076,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.3465469777584076,
+            "agreement": 1
+          }
+        ],
+        "07_24_01_046.png": [
+          {
+            "raw_class": "handbag",
+            "confidence": 0.39937180280685425,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.325762540102005,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.32004639506340027,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.31225576996803284,
+            "agreement": 1
+          }
+        ],
+        "07_24_27_343.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.3662840723991394,
+            "agreement": 1
+          }
+        ],
+        "07_26_31_015.png": [
+          {
+            "raw_class": "handbag",
+            "confidence": 0.7590163350105286,
+            "agreement": 1
+          }
+        ],
+        "07_27_15_531.png": [
+          {
+            "raw_class": "bottle",
+            "confidence": 0.4198201596736908,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.27204057574272156,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.2626429796218872,
+            "agreement": 1
+          }
+        ],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.8137291073799133,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.6656423211097717,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.4030328094959259,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.35770583152770996,
+            "agreement": 1
+          },
+          {
+            "raw_class": "teddy bear",
+            "confidence": 0.26646125316619873,
+            "agreement": 1
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "person",
+            "confidence": 0.4738921821117401,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.3201007544994354,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.2886731028556824,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.2743985652923584,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.2670918405056,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.3833896517753601,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.2684210538864136,
+            "agreement": 1
+          }
+        ],
+        "07_34_05_062.png": [],
+        "07_35_38_343.png": [
+          {
+            "raw_class": "kite",
+            "confidence": 0.34058284759521484,
+            "agreement": 1
+          }
+        ],
+        "08_55_09_862.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.7141073346138,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.5277525782585144,
+            "agreement": 1
+          }
+        ],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "kite",
+            "confidence": 0.45065778493881226,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.3377147614955902,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.3059965670108795,
+            "agreement": 1
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "clock",
+            "confidence": 0.4491560757160187,
+            "agreement": 1
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "airplane",
+            "confidence": 0.5942551493644714,
+            "agreement": 1
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.6627301573753357,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.38455671072006226,
+            "agreement": 1
+          }
+        ]
+      }
+    },
+    "Faster_R-CNN": {
+      "model_size_mb": 159.7431526184082,
+      "latency_ms_trimmed_mean": 1913.850141664928,
+      "latency_ms_raw": [
+        2220.4038000199944,
+        2081.443900009617,
+        1473.0107999639586,
+        1853.569500031881,
+        1454.0163000347093,
+        1581.4746000105515,
+        1664.9015999864787,
+        1777.5752000743523,
+        1374.0974999964237,
+        1637.2636000160128,
+        1558.6868000682443,
+        2018.0137999122962,
+        1946.6061999555677,
+        1691.9729999499395,
+        1424.0669999271631,
+        1565.3583999956027,
+        2029.6736999880522,
+        1737.2817998984829,
+        2135.887400014326,
+        1952.7591000078246,
+        2219.1241000546142,
+        2114.238900016062,
+        1959.174699964933,
+        1908.2507999846712,
+        2381.4860000275075,
+        2785.9541999641806,
+        2635.526700061746,
+        2628.269200096838,
+        2261.1303000012413,
+        2163.1154000060633
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 286.3707682291667,
+      "peak_memory_delta_mb_raw": [
+        382.33984375,
+        413.9296875,
+        191.03125,
+        375.21875,
+        172.7578125,
+        223.3984375,
+        280.390625,
+        281.796875,
+        209.12890625,
+        271.09375,
+        230.23828125,
+        394.2890625,
+        345.28125,
+        290.06640625,
+        196.0859375,
+        260.19140625,
+        417.5546875,
+        237.6171875,
+        449.68359375,
+        227.61328125,
+        275.1171875,
+        274.83984375,
+        196.5625,
+        213.91015625,
+        267.4765625,
+        390.53515625,
+        283.1640625,
+        307.9375,
+        373.6328125,
+        281.05859375
+      ],
+      "map": {
+        "AP": 0.0031503150315031502,
+        "AP50": 0.0063006300630063005,
+        "AP75": 0.0,
+        "AP_small": -1.0,
+        "AP_medium": 0.0,
+        "AP_large": 0.005775577557755775,
+        "AR1": 0.00909090909090909,
+        "AR10": 0.00909090909090909,
+        "AR100": 0.00909090909090909,
+        "AR_small": -1.0,
+        "AR_medium": 0.0,
+        "AR_large": 0.011111111111111112
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [
+          {
+            "raw_class": "train",
+            "confidence": 0.4382675886154175,
+            "agreement": 1
+          },
+          {
+            "raw_class": "traffic light",
+            "confidence": 0.26767703890800476,
+            "agreement": 1
+          }
+        ],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.4167312979698181,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.3614254891872406,
+            "agreement": 1
+          },
+          {
+            "raw_class": "potted plant",
+            "confidence": 0.3075726628303528,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.6391013860702515,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.30344870686531067,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_937.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.8781619668006897,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.7685062885284424,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.2982321083545685,
+            "agreement": 1
+          },
+          {
+            "raw_class": "chair",
+            "confidence": 0.268542617559433,
+            "agreement": 1
+          },
+          {
+            "raw_class": "knife",
+            "confidence": 0.2556622624397278,
+            "agreement": 1
+          }
+        ],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.7991770505905151,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3267614543437958,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.2554019093513489,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [
+          {
+            "raw_class": "truck",
+            "confidence": 0.4516960382461548,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.36280357837677,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.3606540262699127,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3445025682449341,
+            "agreement": 1
+          },
+          {
+            "raw_class": "boat",
+            "confidence": 0.2715685963630676,
+            "agreement": 1
+          }
+        ],
+        "07_11_54_109.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.6268211007118225,
+            "agreement": 1
+          }
+        ],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.4135686755180359,
+            "agreement": 1
+          },
+          {
+            "raw_class": "apple",
+            "confidence": 0.329487144947052,
+            "agreement": 1
+          },
+          {
+            "raw_class": "kite",
+            "confidence": 0.30271732807159424,
+            "agreement": 1
+          },
+          {
+            "raw_class": "stop sign",
+            "confidence": 0.26600316166877747,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [
+          {
+            "raw_class": "book",
+            "confidence": 0.42367690801620483,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.32954874634742737,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3258820176124573,
+            "agreement": 1
+          }
+        ],
+        "07_16_10_859.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.5080374479293823,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.35619598627090454,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.2764611840248108,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.26810213923454285,
+            "agreement": 1
+          }
+        ],
+        "07_18_31_296.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.3689143657684326,
+            "agreement": 1
+          },
+          {
+            "raw_class": "stop sign",
+            "confidence": 0.34159189462661743,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.26461926102638245,
+            "agreement": 1
+          }
+        ],
+        "07_18_35_843.png": [
+          {
+            "raw_class": "clock",
+            "confidence": 0.639552891254425,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.3419923186302185,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.3011415898799896,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.2907695174217224,
+            "agreement": 1
+          },
+          {
+            "raw_class": "microwave",
+            "confidence": 0.2841377258300781,
+            "agreement": 1
+          }
+        ],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "cup",
+            "confidence": 0.5801349878311157,
+            "agreement": 1
+          },
+          {
+            "raw_class": "apple",
+            "confidence": 0.5740742087364197,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3998888432979584,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.37933820486068726,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cup",
+            "confidence": 0.3327297568321228,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.2864888310432434,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.2510640621185303,
+            "agreement": 1
+          }
+        ],
+        "07_20_56_703.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.8165494203567505,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.6269843578338623,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.6188774704933167,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.5109697580337524,
+            "agreement": 1
+          },
+          {
+            "raw_class": "traffic light",
+            "confidence": 0.40249115228652954,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3565191626548767,
+            "agreement": 1
+          },
+          {
+            "raw_class": "spoon",
+            "confidence": 0.292945921421051,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.28130972385406494,
+            "agreement": 1
+          }
+        ],
+        "07_22_27_687.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.5927425622940063,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.4162251353263855,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.32782605290412903,
+            "agreement": 1
+          }
+        ],
+        "07_22_34_546.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.8947196006774902,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.38721656799316406,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.31526699662208557,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.27372774481773376,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.2566961348056793,
+            "agreement": 1
+          }
+        ],
+        "07_24_01_046.png": [
+          {
+            "raw_class": "traffic light",
+            "confidence": 0.5939524173736572,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.5259501338005066,
+            "agreement": 1
+          },
+          {
+            "raw_class": "kite",
+            "confidence": 0.4092116951942444,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.34225621819496155,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.2581782639026642,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cup",
+            "confidence": 0.2531006336212158,
+            "agreement": 1
+          }
+        ],
+        "07_24_27_343.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.3785448372364044,
+            "agreement": 1
+          }
+        ],
+        "07_26_31_015.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.5615431666374207,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.4264967143535614,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.2926160991191864,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.278173565864563,
+            "agreement": 1
+          }
+        ],
+        "07_27_15_531.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.6396265029907227,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.26258039474487305,
+            "agreement": 1
+          }
+        ],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.7120262980461121,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.3917098045349121,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3853518068790436,
+            "agreement": 1
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.9443731307983398,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.8191512823104858,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.5730562806129456,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.401103675365448,
+            "agreement": 1
+          },
+          {
+            "raw_class": "book",
+            "confidence": 0.33293211460113525,
+            "agreement": 1
+          },
+          {
+            "raw_class": "book",
+            "confidence": 0.3064936697483063,
+            "agreement": 1
+          },
+          {
+            "raw_class": "potted plant",
+            "confidence": 0.28545019030570984,
+            "agreement": 1
+          },
+          {
+            "raw_class": "potted plant",
+            "confidence": 0.26420658826828003,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.2548407018184662,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.7031171321868896,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.5329145789146423,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.2543715834617615,
+            "agreement": 1
+          }
+        ],
+        "07_34_05_062.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.8453611135482788,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.7251677513122559,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.5038954615592957,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.30839237570762634,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.2881834805011749,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.2721749246120453,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.26450932025909424,
+            "agreement": 1
+          }
+        ],
+        "07_35_38_343.png": [
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.6157605051994324,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.38816767930984497,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.36839503049850464,
+            "agreement": 1
+          }
+        ],
+        "08_55_09_862.png": [
+          {
+            "raw_class": "frisbee",
+            "confidence": 0.42568743228912354,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3366062045097351,
+            "agreement": 1
+          }
+        ],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.7676655650138855,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.6095429062843323,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3183848559856415,
+            "agreement": 1
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.6337953805923462,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.5603126883506775,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.32058751583099365,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.3068296015262604,
+            "agreement": 1
+          },
+          {
+            "raw_class": "airplane",
+            "confidence": 0.29092320799827576,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.27834635972976685,
+            "agreement": 1
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "train",
+            "confidence": 0.6806237101554871,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.2804735004901886,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.2548162341117859,
+            "agreement": 1
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "truck",
+            "confidence": 0.3730659782886505,
+            "agreement": 1
+          },
+          {
+            "raw_class": "baseball bat",
+            "confidence": 0.3518323004245758,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.3363843560218811,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.26706206798553467,
+            "agreement": 1
+          }
+        ]
+      }
+    }
+  },
+  "2_ensemble": {
+    "YOLO26s+RF-DETR": {
+      "model_size_mb": 368.79535961151123,
+      "latency_ms_trimmed_mean": 408.30962916758534,
+      "latency_ms_raw": [
+        400.5530000431463,
+        403.57319999020547,
+        450.77400002628565,
+        421.8179000308737,
+        445.16909995581955,
+        423.4940999886021,
+        435.12989999726415,
+        375.27700001373887,
+        414.92629994172603,
+        359.1927000088617,
+        385.49589994363487,
+        353.2147000078112,
+        404.37120001297444,
+        427.31759999878705,
+        400.9524999419227,
+        380.11210004333407,
+        422.6462000515312,
+        407.5307999737561,
+        382.3298999341205,
+        389.70850000623614,
+        444.7779000038281,
+        472.8037000168115,
+        459.0065000811592,
+        422.99150000326335,
+        366.48079997394234,
+        351.6003000549972,
+        374.742400017567,
+        426.2426000786945,
+        413.5552999796346,
+        430.23540009744465
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 31.9111328125,
+      "peak_memory_delta_mb_raw": [
+        12.00390625,
+        28.03515625,
+        0.00390625,
+        2.40234375,
+        49.25390625,
+        41.80078125,
+        40.14453125,
+        29.8671875,
+        40.25,
+        40.125,
+        40.984375,
+        21.08984375,
+        21.23828125,
+        32.58203125,
+        42.2109375,
+        40.14453125,
+        34.7890625,
+        40.91796875,
+        22.19921875,
+        42.09765625,
+        22.75,
+        42.6875,
+        42.6953125,
+        25.08203125,
+        29.8828125,
+        21.484375,
+        26.4375,
+        29.875,
+        21.68359375,
+        30.1953125
+      ],
+      "map": {
+        "AP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "AP_small": -1.0,
+        "AP_medium": 0.0,
+        "AP_large": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "AR_small": -1.0,
+        "AR_medium": 0.0,
+        "AR_large": 0.0
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.33133870363235474,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.3943716585636139,
+            "agreement": 1
+          }
+        ],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "bottle",
+            "confidence": 0.5910678505897522,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.3189293146133423,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [
+          {
+            "raw_class": "mouse",
+            "confidence": 0.2538837194442749,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.714749813079834,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_937.png": [
+          {
+            "raw_class": "truck",
+            "confidence": 0.5891944766044617,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.48291170597076416,
+            "agreement": 1
+          }
+        ],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.4015507400035858,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.47440922260284424,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.7034865021705627,
+            "agreement": 1
+          }
+        ],
+        "07_11_54_109.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.5431108474731445,
+            "agreement": 1
+          }
+        ],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.3657418191432953,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.6294171810150146,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [
+          {
+            "raw_class": "teddy bear",
+            "confidence": 0.36829397082328796,
+            "agreement": 1
+          },
+          {
+            "raw_class": "laptop",
+            "confidence": 0.5903638005256653,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bed",
+            "confidence": 0.2757730185985565,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.2762026786804199,
+            "agreement": 1
+          }
+        ],
+        "07_16_10_859.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.8536180853843689,
+            "agreement": 1
+          }
+        ],
+        "07_18_31_296.png": [
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.3746451139450073,
+            "agreement": 1
+          }
+        ],
+        "07_18_35_843.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.2596657872200012,
+            "agreement": 1
+          }
+        ],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.538936197757721,
+            "agreement": 1
+          }
+        ],
+        "07_20_56_703.png": [
+          {
+            "raw_class": "handbag",
+            "confidence": 0.3095037341117859,
+            "agreement": 1
+          }
+        ],
+        "07_22_27_687.png": [
+          {
+            "raw_class": "remote",
+            "confidence": 0.32344046235084534,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3564283847808838,
+            "agreement": 1
+          }
+        ],
+        "07_22_34_546.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.3465469777584076,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bed",
+            "confidence": 0.28471139073371887,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.4760635793209076,
+            "agreement": 1
+          }
+        ],
+        "07_24_01_046.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.31225576996803284,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.2774035930633545,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.39937180280685425,
+            "agreement": 1
+          },
+          {
+            "raw_class": "kite",
+            "confidence": 0.39129117131233215,
+            "agreement": 1
+          }
+        ],
+        "07_24_27_343.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.32921531796455383,
+            "agreement": 2
+          }
+        ],
+        "07_26_31_015.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.5170781016349792,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.7590163350105286,
+            "agreement": 1
+          }
+        ],
+        "07_27_15_531.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.27204057574272156,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.4198201596736908,
+            "agreement": 1
+          }
+        ],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "teddy bear",
+            "confidence": 0.26646125316619873,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.8137291073799133,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.4030328094959259,
+            "agreement": 1
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "person",
+            "confidence": 0.4738921821117401,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.2886731028556824,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.3264816701412201,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.49944978952407837,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.2684210538864136,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.25855404138565063,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.3833896517753601,
+            "agreement": 1
+          }
+        ],
+        "07_34_05_062.png": [],
+        "07_35_38_343.png": [
+          {
+            "raw_class": "kite",
+            "confidence": 0.34058284759521484,
+            "agreement": 1
+          }
+        ],
+        "08_55_09_862.png": [
+          {
+            "raw_class": "handbag",
+            "confidence": 0.5277525782585144,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.7141073346138,
+            "agreement": 1
+          }
+        ],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "person",
+            "confidence": 0.3377147614955902,
+            "agreement": 2
+          },
+          {
+            "raw_class": "kite",
+            "confidence": 0.45065778493881226,
+            "agreement": 1
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "clock",
+            "confidence": 0.4491560757160187,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.5967400074005127,
+            "agreement": 1
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.9039703607559204,
+            "agreement": 1
+          },
+          {
+            "raw_class": "airplane",
+            "confidence": 0.5942551493644714,
+            "agreement": 1
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.6627301573753357,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.38455671072006226,
+            "agreement": 2
+          }
+        ]
+      }
+    },
+    "YOLO26s+FasterRCNN": {
+      "model_size_mb": 179.21978092193604,
+      "latency_ms_trimmed_mean": 2137.2671458375407,
+      "latency_ms_raw": [
+        2363.6972999665886,
+        2695.7960000727326,
+        2001.6623000847176,
+        2623.551099910401,
+        2098.074399982579,
+        2257.4785000178963,
+        2277.779800002463,
+        2373.1988000217825,
+        1995.099899941124,
+        2219.5924000116065,
+        2165.284200105816,
+        2702.4929999606684,
+        2435.7003000332043,
+        2104.956900002435,
+        1768.4708000160754,
+        1928.0150999547914,
+        2309.595200000331,
+        2002.8355999384075,
+        2291.6748999850824,
+        1877.7096000267193,
+        1970.711800036952,
+        1851.0026999283582,
+        1810.1388000650331,
+        1753.7847999483347,
+        2010.4530999669805,
+        2301.3161999406293,
+        2073.6630000174046,
+        2307.955599972047,
+        2040.4180000768974,
+        2036.5359000861645
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 289.16552734375,
+      "peak_memory_delta_mb_raw": [
+        389.35546875,
+        382.40625,
+        244.578125,
+        383.17578125,
+        195.0,
+        214.8203125,
+        282.375,
+        272.375,
+        217.01171875,
+        260.85546875,
+        230.02734375,
+        428.6640625,
+        375.2109375,
+        291.53125,
+        186.8203125,
+        259.3046875,
+        477.5390625,
+        228.09765625,
+        411.8359375,
+        295.08203125,
+        271.31640625,
+        249.09765625,
+        189.0625,
+        203.26171875,
+        318.81640625,
+        424.83203125,
+        311.78515625,
+        283.8203125,
+        300.4375,
+        263.39453125
+      ],
+      "map": {
+        "AP": 0.0031503150315031502,
+        "AP50": 0.0063006300630063005,
+        "AP75": 0.0,
+        "AP_small": -1.0,
+        "AP_medium": 0.0,
+        "AP_large": 0.005775577557755775,
+        "AR1": 0.00909090909090909,
+        "AR10": 0.00909090909090909,
+        "AR100": 0.00909090909090909,
+        "AR_small": -1.0,
+        "AR_medium": 0.0,
+        "AR_large": 0.011111111111111112
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [
+          {
+            "raw_class": "traffic light",
+            "confidence": 0.26767703890800476,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.4382675886154175,
+            "agreement": 1
+          }
+        ],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.3614254891872406,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.4167312979698181,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.3189293146133423,
+            "agreement": 1
+          },
+          {
+            "raw_class": "potted plant",
+            "confidence": 0.3075726628303528,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.6391013860702515,
+            "agreement": 2
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.30344870686531067,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_937.png": [
+          {
+            "raw_class": "chair",
+            "confidence": 0.268542617559433,
+            "agreement": 1
+          },
+          {
+            "raw_class": "knife",
+            "confidence": 0.2556622624397278,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.2982321083545685,
+            "agreement": 2
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.7685062885284424,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.8781619668006897,
+            "agreement": 1
+          }
+        ],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.4015507400035858,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3267614543437958,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.2554019093513489,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.7991770505905151,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.36280357837677,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.3606540262699127,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.4516960382461548,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3445025682449341,
+            "agreement": 1
+          },
+          {
+            "raw_class": "boat",
+            "confidence": 0.2715685963630676,
+            "agreement": 1
+          }
+        ],
+        "07_11_54_109.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.6268211007118225,
+            "agreement": 1
+          }
+        ],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "stop sign",
+            "confidence": 0.26600316166877747,
+            "agreement": 1
+          },
+          {
+            "raw_class": "apple",
+            "confidence": 0.329487144947052,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3657418191432953,
+            "agreement": 2
+          },
+          {
+            "raw_class": "kite",
+            "confidence": 0.30271732807159424,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [
+          {
+            "raw_class": "bed",
+            "confidence": 0.2757730185985565,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.32954874634742737,
+            "agreement": 1
+          },
+          {
+            "raw_class": "book",
+            "confidence": 0.42367690801620483,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3258820176124573,
+            "agreement": 1
+          }
+        ],
+        "07_16_10_859.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.5080374479293823,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.35619598627090454,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.26810213923454285,
+            "agreement": 1
+          }
+        ],
+        "07_18_31_296.png": [
+          {
+            "raw_class": "stop sign",
+            "confidence": 0.34159189462661743,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.26461926102638245,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3689143657684326,
+            "agreement": 1
+          }
+        ],
+        "07_18_35_843.png": [
+          {
+            "raw_class": "microwave",
+            "confidence": 0.2841377258300781,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.3419923186302185,
+            "agreement": 1
+          },
+          {
+            "raw_class": "clock",
+            "confidence": 0.639552891254425,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.2907695174217224,
+            "agreement": 1
+          }
+        ],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.37933820486068726,
+            "agreement": 1
+          },
+          {
+            "raw_class": "apple",
+            "confidence": 0.5740742087364197,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3998888432979584,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cup",
+            "confidence": 0.5801349878311157,
+            "agreement": 1
+          }
+        ],
+        "07_20_56_703.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.8165494203567505,
+            "agreement": 1
+          },
+          {
+            "raw_class": "spoon",
+            "confidence": 0.292945921421051,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.6269843578338623,
+            "agreement": 1
+          },
+          {
+            "raw_class": "traffic light",
+            "confidence": 0.40249115228652954,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.28130972385406494,
+            "agreement": 1
+          }
+        ],
+        "07_22_27_687.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.5927425622940063,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3564283847808838,
+            "agreement": 2
+          }
+        ],
+        "07_22_34_546.png": [
+          {
+            "raw_class": "bed",
+            "confidence": 0.28471139073371887,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.31526699662208557,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.8947196006774902,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.38721656799316406,
+            "agreement": 1
+          }
+        ],
+        "07_24_01_046.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.2774035930633545,
+            "agreement": 2
+          },
+          {
+            "raw_class": "cup",
+            "confidence": 0.2531006336212158,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.5259501338005066,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.2581782639026642,
+            "agreement": 1
+          },
+          {
+            "raw_class": "kite",
+            "confidence": 0.39129117131233215,
+            "agreement": 2
+          },
+          {
+            "raw_class": "traffic light",
+            "confidence": 0.5939524173736572,
+            "agreement": 1
+          }
+        ],
+        "07_24_27_343.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.32921531796455383,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3785448372364044,
+            "agreement": 1
+          }
+        ],
+        "07_26_31_015.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.5615431666374207,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.278173565864563,
+            "agreement": 2
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.2926160991191864,
+            "agreement": 1
+          }
+        ],
+        "07_27_15_531.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.6396265029907227,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.26258039474487305,
+            "agreement": 1
+          }
+        ],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.7120262980461121,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3853518068790436,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.3917098045349121,
+            "agreement": 1
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "handbag",
+            "confidence": 0.3264816701412201,
+            "agreement": 1
+          },
+          {
+            "raw_class": "book",
+            "confidence": 0.33293211460113525,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.9443731307983398,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.8191512823104858,
+            "agreement": 1
+          },
+          {
+            "raw_class": "potted plant",
+            "confidence": 0.28545019030570984,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.2543715834617615,
+            "agreement": 2
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.7031171321868896,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.25855404138565063,
+            "agreement": 2
+          }
+        ],
+        "07_34_05_062.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.7251677513122559,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.2881834805011749,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.2721749246120453,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.8453611135482788,
+            "agreement": 1
+          }
+        ],
+        "07_35_38_343.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.38816767930984497,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.6157605051994324,
+            "agreement": 1
+          }
+        ],
+        "08_55_09_862.png": [
+          {
+            "raw_class": "frisbee",
+            "confidence": 0.42568743228912354,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3366062045097351,
+            "agreement": 1
+          }
+        ],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.7676655650138855,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.48736315965652466,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.6095429062843323,
+            "agreement": 1
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "person",
+            "confidence": 0.27834635972976685,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.3068296015262604,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.5967400074005127,
+            "agreement": 2
+          },
+          {
+            "raw_class": "airplane",
+            "confidence": 0.29092320799827576,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.5603126883506775,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.32058751583099365,
+            "agreement": 1
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "truck",
+            "confidence": 0.2804735004901886,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.2548162341117859,
+            "agreement": 2
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.6806237101554871,
+            "agreement": 1
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "baseball bat",
+            "confidence": 0.3518323004245758,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.3730659782886505,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.6846638321876526,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.3363843560218811,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.26706206798553467,
+            "agreement": 1
+          }
+        ]
+      }
+    },
+    "RF-DETR+FasterRCNN": {
+      "model_size_mb": 509.0618839263916,
+      "latency_ms_trimmed_mean": 2351.6830666776514,
+      "latency_ms_raw": [
+        2259.6506000263616,
+        2646.5129000134766,
+        1953.731800080277,
+        2691.2549999542534,
+        2202.6839000172913,
+        2263.5021000169218,
+        2334.8115000408143,
+        2529.7889000503346,
+        2007.5002000667155,
+        2269.8582999873906,
+        2300.3346000332385,
+        2733.122200006619,
+        2714.3495000200346,
+        2460.78550000675,
+        2091.944899992086,
+        2274.483900051564,
+        2930.9835999738425,
+        2300.0958000775427,
+        2606.0868999920785,
+        2398.1939000077546,
+        2439.606999978423,
+        2235.353900003247,
+        2142.7166999783367,
+        2173.792500048876,
+        2339.3735999707133,
+        2602.2610999643803,
+        2464.6925000706688,
+        2284.683599951677,
+        2127.924000029452,
+        2085.3863999946043
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 294.5836588541667,
+      "peak_memory_delta_mb_raw": [
+        318.69921875,
+        369.1953125,
+        148.73046875,
+        379.8828125,
+        234.12109375,
+        214.84765625,
+        276.16015625,
+        272.58984375,
+        202.75390625,
+        247.25390625,
+        301.95703125,
+        466.36328125,
+        355.94921875,
+        300.93359375,
+        181.34375,
+        299.125,
+        449.578125,
+        269.9140625,
+        361.1875,
+        262.59375,
+        273.59375,
+        239.72265625,
+        270.296875,
+        201.78515625,
+        332.9375,
+        365.24609375,
+        315.09375,
+        404.33203125,
+        320.5546875,
+        285.3984375
+      ],
+      "map": {
+        "AP": 0.0031503150315031502,
+        "AP50": 0.0063006300630063005,
+        "AP75": 0.0,
+        "AP_small": -1.0,
+        "AP_medium": 0.0,
+        "AP_large": 0.005775577557755775,
+        "AR1": 0.00909090909090909,
+        "AR10": 0.00909090909090909,
+        "AR100": 0.00909090909090909,
+        "AR_small": -1.0,
+        "AR_medium": 0.0,
+        "AR_large": 0.011111111111111112
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [
+          {
+            "raw_class": "traffic light",
+            "confidence": 0.26767703890800476,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.33133870363235474,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.3943716585636139,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.4382675886154175,
+            "agreement": 1
+          }
+        ],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.3614254891872406,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.4167312979698181,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.5910678505897522,
+            "agreement": 1
+          },
+          {
+            "raw_class": "potted plant",
+            "confidence": 0.3075726628303528,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [
+          {
+            "raw_class": "mouse",
+            "confidence": 0.2538837194442749,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.6391013860702515,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.30344870686531067,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_937.png": [
+          {
+            "raw_class": "chair",
+            "confidence": 0.268542617559433,
+            "agreement": 1
+          },
+          {
+            "raw_class": "knife",
+            "confidence": 0.2556622624397278,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.2982321083545685,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.48291170597076416,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.7685062885284424,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.8781619668006897,
+            "agreement": 1
+          }
+        ],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.3267614543437958,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.2554019093513489,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.7991770505905151,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.36280357837677,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.3606540262699127,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.7034865021705627,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.4516960382461548,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3445025682449341,
+            "agreement": 1
+          },
+          {
+            "raw_class": "boat",
+            "confidence": 0.2715685963630676,
+            "agreement": 1
+          }
+        ],
+        "07_11_54_109.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.5431108474731445,
+            "agreement": 2
+          }
+        ],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.4135686755180359,
+            "agreement": 1
+          },
+          {
+            "raw_class": "stop sign",
+            "confidence": 0.26600316166877747,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.6294171810150146,
+            "agreement": 1
+          },
+          {
+            "raw_class": "kite",
+            "confidence": 0.30271732807159424,
+            "agreement": 1
+          },
+          {
+            "raw_class": "apple",
+            "confidence": 0.329487144947052,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [
+          {
+            "raw_class": "teddy bear",
+            "confidence": 0.36829397082328796,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.32954874634742737,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.2762026786804199,
+            "agreement": 1
+          },
+          {
+            "raw_class": "book",
+            "confidence": 0.42367690801620483,
+            "agreement": 1
+          },
+          {
+            "raw_class": "laptop",
+            "confidence": 0.5903638005256653,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3258820176124573,
+            "agreement": 1
+          }
+        ],
+        "07_16_10_859.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.8536180853843689,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.5080374479293823,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.35619598627090454,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.26810213923454285,
+            "agreement": 1
+          }
+        ],
+        "07_18_31_296.png": [
+          {
+            "raw_class": "stop sign",
+            "confidence": 0.34159189462661743,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.26461926102638245,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3689143657684326,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.3746451139450073,
+            "agreement": 1
+          }
+        ],
+        "07_18_35_843.png": [
+          {
+            "raw_class": "clock",
+            "confidence": 0.639552891254425,
+            "agreement": 1
+          },
+          {
+            "raw_class": "microwave",
+            "confidence": 0.2841377258300781,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.2596657872200012,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.2907695174217224,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.3419923186302185,
+            "agreement": 1
+          }
+        ],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "cup",
+            "confidence": 0.5801349878311157,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.538936197757721,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.37933820486068726,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3998888432979584,
+            "agreement": 1
+          },
+          {
+            "raw_class": "apple",
+            "confidence": 0.5740742087364197,
+            "agreement": 1
+          }
+        ],
+        "07_20_56_703.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.8165494203567505,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.3095037341117859,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.28130972385406494,
+            "agreement": 1
+          },
+          {
+            "raw_class": "spoon",
+            "confidence": 0.292945921421051,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.6269843578338623,
+            "agreement": 1
+          },
+          {
+            "raw_class": "traffic light",
+            "confidence": 0.40249115228652954,
+            "agreement": 1
+          }
+        ],
+        "07_22_27_687.png": [
+          {
+            "raw_class": "remote",
+            "confidence": 0.32344046235084534,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.4162251353263855,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.5927425622940063,
+            "agreement": 1
+          }
+        ],
+        "07_22_34_546.png": [
+          {
+            "raw_class": "handbag",
+            "confidence": 0.4760635793209076,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.31526699662208557,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.3465469777584076,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.8947196006774902,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.38721656799316406,
+            "agreement": 1
+          }
+        ],
+        "07_24_01_046.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.34225621819496155,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cup",
+            "confidence": 0.2531006336212158,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.39937180280685425,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.31225576996803284,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.5259501338005066,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.2581782639026642,
+            "agreement": 1
+          },
+          {
+            "raw_class": "kite",
+            "confidence": 0.4092116951942444,
+            "agreement": 1
+          },
+          {
+            "raw_class": "traffic light",
+            "confidence": 0.5939524173736572,
+            "agreement": 1
+          }
+        ],
+        "07_24_27_343.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.3662840723991394,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3785448372364044,
+            "agreement": 1
+          }
+        ],
+        "07_26_31_015.png": [
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.2926160991191864,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.5615431666374207,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.278173565864563,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.7590163350105286,
+            "agreement": 1
+          }
+        ],
+        "07_27_15_531.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.27204057574272156,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.6396265029907227,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.26258039474487305,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.4198201596736908,
+            "agreement": 1
+          }
+        ],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "teddy bear",
+            "confidence": 0.26646125316619873,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.7120262980461121,
+            "agreement": 2
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3853518068790436,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.3917098045349121,
+            "agreement": 2
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "person",
+            "confidence": 0.4738921821117401,
+            "agreement": 1
+          },
+          {
+            "raw_class": "book",
+            "confidence": 0.33293211460113525,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.2886731028556824,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.9443731307983398,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.8191512823104858,
+            "agreement": 1
+          },
+          {
+            "raw_class": "potted plant",
+            "confidence": 0.28545019030570984,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.5329145789146423,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.2684210538864136,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.3833896517753601,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.2543715834617615,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.7031171321868896,
+            "agreement": 1
+          }
+        ],
+        "07_34_05_062.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.7251677513122559,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.2881834805011749,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.2721749246120453,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.8453611135482788,
+            "agreement": 1
+          }
+        ],
+        "07_35_38_343.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.38816767930984497,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.6157605051994324,
+            "agreement": 1
+          },
+          {
+            "raw_class": "kite",
+            "confidence": 0.34058284759521484,
+            "agreement": 1
+          }
+        ],
+        "08_55_09_862.png": [
+          {
+            "raw_class": "frisbee",
+            "confidence": 0.42568743228912354,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3366062045097351,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.5277525782585144,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.7141073346138,
+            "agreement": 1
+          }
+        ],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.7676655650138855,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.3377147614955902,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.6095429062843323,
+            "agreement": 1
+          },
+          {
+            "raw_class": "kite",
+            "confidence": 0.45065778493881226,
+            "agreement": 1
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "clock",
+            "confidence": 0.4491560757160187,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.27834635972976685,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.3068296015262604,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.6337953805923462,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.5603126883506775,
+            "agreement": 1
+          },
+          {
+            "raw_class": "airplane",
+            "confidence": 0.29092320799827576,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.32058751583099365,
+            "agreement": 1
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "truck",
+            "confidence": 0.2804735004901886,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.6806237101554871,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.2548162341117859,
+            "agreement": 1
+          },
+          {
+            "raw_class": "airplane",
+            "confidence": 0.5942551493644714,
+            "agreement": 1
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "baseball bat",
+            "confidence": 0.3518323004245758,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.3730659782886505,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.38455671072006226,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.3363843560218811,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.26706206798553467,
+            "agreement": 2
+          }
+        ]
+      }
+    },
+    "YOLO26s+RF-DETR+FasterRCNN": {
+      "model_size_mb": 528.5385122299194,
+      "latency_ms_trimmed_mean": 2495.835654156205,
+      "latency_ms_raw": [
+        2108.7852999335155,
+        2469.963499926962,
+        1863.680399954319,
+        2355.7156000752,
+        1928.0396000249311,
+        2033.7780999252573,
+        2228.567300015129,
+        2249.7018999420106,
+        1922.1617999719456,
+        2202.486400026828,
+        2105.1504000788555,
+        2790.894199977629,
+        2812.267699977383,
+        2606.400999939069,
+        2485.208799946122,
+        2730.117900064215,
+        3087.45590003673,
+        2579.11069993861,
+        2839.096099953167,
+        2537.8428999101743,
+        2653.4204999916255,
+        2556.8934000330046,
+        2453.2789000077173,
+        2395.304000005126,
+        2664.343300042674,
+        2909.4312000088394,
+        2843.7950999941677,
+        2797.709200065583,
+        2648.6252999166027,
+        2595.3933000564575
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 298.7623697916667,
+      "peak_memory_delta_mb_raw": [
+        234.12109375,
+        403.7421875,
+        149.62890625,
+        383.67578125,
+        181.4609375,
+        223.515625,
+        273.6484375,
+        272.4609375,
+        214.58984375,
+        276.1953125,
+        300.87890625,
+        439.15625,
+        337.50390625,
+        291.65234375,
+        186.71484375,
+        299.79296875,
+        451.85546875,
+        273.29296875,
+        356.1953125,
+        266.2265625,
+        281.99609375,
+        263.87890625,
+        249.73828125,
+        273.5703125,
+        333.58203125,
+        393.23828125,
+        315.19140625,
+        366.1796875,
+        316.15234375,
+        373.01953125
+      ],
+      "map": {
+        "AP": 0.0031503150315031502,
+        "AP50": 0.0063006300630063005,
+        "AP75": 0.0,
+        "AP_small": -1.0,
+        "AP_medium": 0.0,
+        "AP_large": 0.005775577557755775,
+        "AR1": 0.00909090909090909,
+        "AR10": 0.00909090909090909,
+        "AR100": 0.00909090909090909,
+        "AR_small": -1.0,
+        "AR_medium": 0.0,
+        "AR_large": 0.011111111111111112
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [
+          {
+            "raw_class": "traffic light",
+            "confidence": 0.26767703890800476,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.33133870363235474,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.3943716585636139,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.4382675886154175,
+            "agreement": 1
+          }
+        ],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "handbag",
+            "confidence": 0.3189293146133423,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.4167312979698181,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.5910678505897522,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.3614254891872406,
+            "agreement": 1
+          },
+          {
+            "raw_class": "potted plant",
+            "confidence": 0.3075726628303528,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [
+          {
+            "raw_class": "mouse",
+            "confidence": 0.2538837194442749,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.6391013860702515,
+            "agreement": 2
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.30344870686531067,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_937.png": [
+          {
+            "raw_class": "chair",
+            "confidence": 0.268542617559433,
+            "agreement": 1
+          },
+          {
+            "raw_class": "knife",
+            "confidence": 0.2556622624397278,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.2982321083545685,
+            "agreement": 2
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.48291170597076416,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.7685062885284424,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.8781619668006897,
+            "agreement": 1
+          }
+        ],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.4015507400035858,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3267614543437958,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.2554019093513489,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.7991770505905151,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.36280357837677,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.3606540262699127,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.7034865021705627,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.4516960382461548,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3445025682449341,
+            "agreement": 1
+          },
+          {
+            "raw_class": "boat",
+            "confidence": 0.2715685963630676,
+            "agreement": 1
+          }
+        ],
+        "07_11_54_109.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.5431108474731445,
+            "agreement": 2
+          }
+        ],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.3657418191432953,
+            "agreement": 2
+          },
+          {
+            "raw_class": "stop sign",
+            "confidence": 0.26600316166877747,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.6294171810150146,
+            "agreement": 1
+          },
+          {
+            "raw_class": "kite",
+            "confidence": 0.30271732807159424,
+            "agreement": 1
+          },
+          {
+            "raw_class": "apple",
+            "confidence": 0.329487144947052,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [
+          {
+            "raw_class": "teddy bear",
+            "confidence": 0.36829397082328796,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bed",
+            "confidence": 0.2757730185985565,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.32954874634742737,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.2762026786804199,
+            "agreement": 1
+          },
+          {
+            "raw_class": "book",
+            "confidence": 0.42367690801620483,
+            "agreement": 1
+          },
+          {
+            "raw_class": "laptop",
+            "confidence": 0.5903638005256653,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3258820176124573,
+            "agreement": 1
+          }
+        ],
+        "07_16_10_859.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.8536180853843689,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.5080374479293823,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.35619598627090454,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.26810213923454285,
+            "agreement": 1
+          }
+        ],
+        "07_18_31_296.png": [
+          {
+            "raw_class": "stop sign",
+            "confidence": 0.34159189462661743,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.26461926102638245,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3689143657684326,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.3746451139450073,
+            "agreement": 1
+          }
+        ],
+        "07_18_35_843.png": [
+          {
+            "raw_class": "clock",
+            "confidence": 0.639552891254425,
+            "agreement": 1
+          },
+          {
+            "raw_class": "microwave",
+            "confidence": 0.2841377258300781,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.2596657872200012,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.2907695174217224,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.3419923186302185,
+            "agreement": 1
+          }
+        ],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "cup",
+            "confidence": 0.5801349878311157,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.538936197757721,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.37933820486068726,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.3998888432979584,
+            "agreement": 1
+          },
+          {
+            "raw_class": "apple",
+            "confidence": 0.5740742087364197,
+            "agreement": 1
+          }
+        ],
+        "07_20_56_703.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.8165494203567505,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.3095037341117859,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.28130972385406494,
+            "agreement": 1
+          },
+          {
+            "raw_class": "spoon",
+            "confidence": 0.292945921421051,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.6269843578338623,
+            "agreement": 1
+          },
+          {
+            "raw_class": "traffic light",
+            "confidence": 0.40249115228652954,
+            "agreement": 1
+          }
+        ],
+        "07_22_27_687.png": [
+          {
+            "raw_class": "remote",
+            "confidence": 0.32344046235084534,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3564283847808838,
+            "agreement": 2
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.5927425622940063,
+            "agreement": 1
+          }
+        ],
+        "07_22_34_546.png": [
+          {
+            "raw_class": "bed",
+            "confidence": 0.28471139073371887,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.4760635793209076,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.31526699662208557,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.3465469777584076,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.8947196006774902,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.38721656799316406,
+            "agreement": 1
+          }
+        ],
+        "07_24_01_046.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.2774035930633545,
+            "agreement": 2
+          },
+          {
+            "raw_class": "cup",
+            "confidence": 0.2531006336212158,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.39937180280685425,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.31225576996803284,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.5259501338005066,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.2581782639026642,
+            "agreement": 1
+          },
+          {
+            "raw_class": "kite",
+            "confidence": 0.39129117131233215,
+            "agreement": 2
+          },
+          {
+            "raw_class": "traffic light",
+            "confidence": 0.5939524173736572,
+            "agreement": 1
+          }
+        ],
+        "07_24_27_343.png": [
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.32921531796455383,
+            "agreement": 2
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3785448372364044,
+            "agreement": 1
+          }
+        ],
+        "07_26_31_015.png": [
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.2926160991191864,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.5615431666374207,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.278173565864563,
+            "agreement": 2
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.7590163350105286,
+            "agreement": 1
+          }
+        ],
+        "07_27_15_531.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.27204057574272156,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.6396265029907227,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.26258039474487305,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.4198201596736908,
+            "agreement": 1
+          }
+        ],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "teddy bear",
+            "confidence": 0.26646125316619873,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cell phone",
+            "confidence": 0.7120262980461121,
+            "agreement": 2
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3853518068790436,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.3917098045349121,
+            "agreement": 2
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "handbag",
+            "confidence": 0.3264816701412201,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.4738921821117401,
+            "agreement": 1
+          },
+          {
+            "raw_class": "book",
+            "confidence": 0.33293211460113525,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.2886731028556824,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.9443731307983398,
+            "agreement": 1
+          },
+          {
+            "raw_class": "bottle",
+            "confidence": 0.8191512823104858,
+            "agreement": 1
+          },
+          {
+            "raw_class": "potted plant",
+            "confidence": 0.28545019030570984,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "cake",
+            "confidence": 0.25855404138565063,
+            "agreement": 2
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.2684210538864136,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.3833896517753601,
+            "agreement": 1
+          },
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.2543715834617615,
+            "agreement": 2
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.7031171321868896,
+            "agreement": 1
+          }
+        ],
+        "07_34_05_062.png": [
+          {
+            "raw_class": "toothbrush",
+            "confidence": 0.7251677513122559,
+            "agreement": 1
+          },
+          {
+            "raw_class": "vase",
+            "confidence": 0.2881834805011749,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dining table",
+            "confidence": 0.2721749246120453,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.8453611135482788,
+            "agreement": 1
+          }
+        ],
+        "07_35_38_343.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.38816767930984497,
+            "agreement": 1
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.6157605051994324,
+            "agreement": 1
+          },
+          {
+            "raw_class": "kite",
+            "confidence": 0.34058284759521484,
+            "agreement": 1
+          }
+        ],
+        "08_55_09_862.png": [
+          {
+            "raw_class": "frisbee",
+            "confidence": 0.42568743228912354,
+            "agreement": 1
+          },
+          {
+            "raw_class": "cake",
+            "confidence": 0.3366062045097351,
+            "agreement": 1
+          },
+          {
+            "raw_class": "handbag",
+            "confidence": 0.5277525782585144,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.7141073346138,
+            "agreement": 1
+          }
+        ],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "vase",
+            "confidence": 0.7676655650138855,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.3377147614955902,
+            "agreement": 2
+          },
+          {
+            "raw_class": "umbrella",
+            "confidence": 0.6095429062843323,
+            "agreement": 1
+          },
+          {
+            "raw_class": "kite",
+            "confidence": 0.45065778493881226,
+            "agreement": 1
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "clock",
+            "confidence": 0.4491560757160187,
+            "agreement": 1
+          },
+          {
+            "raw_class": "person",
+            "confidence": 0.27834635972976685,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.3068296015262604,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.5967400074005127,
+            "agreement": 2
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.5603126883506775,
+            "agreement": 1
+          },
+          {
+            "raw_class": "airplane",
+            "confidence": 0.29092320799827576,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.32058751583099365,
+            "agreement": 1
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "truck",
+            "confidence": 0.2804735004901886,
+            "agreement": 1
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.6806237101554871,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.2548162341117859,
+            "agreement": 2
+          },
+          {
+            "raw_class": "airplane",
+            "confidence": 0.5942551493644714,
+            "agreement": 1
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "baseball bat",
+            "confidence": 0.3518323004245758,
+            "agreement": 1
+          },
+          {
+            "raw_class": "truck",
+            "confidence": 0.3730659782886505,
+            "agreement": 1
+          },
+          {
+            "raw_class": "suitcase",
+            "confidence": 0.38455671072006226,
+            "agreement": 2
+          },
+          {
+            "raw_class": "train",
+            "confidence": 0.3363843560218811,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.26706206798553467,
+            "agreement": 2
+          }
+        ]
+      }
+    }
+  }
+}

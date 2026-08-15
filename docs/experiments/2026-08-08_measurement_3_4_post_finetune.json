@@ -1,0 +1,5177 @@
+{
+  "stage": "post_finetune",
+  "3_solo": {
+    "YOLO26n": {
+      "model_size_mb": 19.790043830871582,
+      "latency_ms_trimmed_mean": 57.12937917269301,
+      "latency_ms_raw": [
+        100.80050001852214,
+        99.63650000281632,
+        97.24439994897693,
+        89.67320004012436,
+        92.16359991114587,
+        87.13780005928129,
+        49.71709998790175,
+        48.864200012758374,
+        54.50650001876056,
+        52.52459994517267,
+        56.176000041887164,
+        59.659200021997094,
+        48.020899994298816,
+        72.78079993557185,
+        53.28190000727773,
+        55.13779993634671,
+        65.83240011241287,
+        49.23520004376769,
+        37.77349996380508,
+        46.609400073066354,
+        35.314599983394146,
+        51.57140002120286,
+        52.88900004234165,
+        45.83329998422414,
+        37.90100000333041,
+        33.35290006361902,
+        47.66789998393506,
+        41.84919991530478,
+        63.890599994920194,
+        48.18210005760193
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 2.0236002604166665,
+      "peak_memory_delta_mb_raw": [
+        16.71875,
+        7.45703125,
+        7.08984375,
+        6.37890625,
+        4.05859375,
+        4.89453125,
+        0.6796875,
+        0.93359375,
+        1.4765625,
+        1.0234375,
+        0.00390625,
+        4.33984375,
+        1.89453125,
+        5.12890625,
+        1.75,
+        0.00390625,
+        5.44140625,
+        0.05859375,
+        1.02734375,
+        0.00390625,
+        0.00390625,
+        1.61328125,
+        0.00390625,
+        1.08203125,
+        0.00390625,
+        0.37890625,
+        1.04296875,
+        0.51953125,
+        3.70703125,
+        1.125
+      ],
+      "map": {
+        "AP": 0.20154515451545152,
+        "AP50": 0.25757575757575757,
+        "AP75": 0.25757575757575757,
+        "AP_small": -1.0,
+        "AP_medium": 0.35,
+        "AP_large": 0.17389072240557388,
+        "AR1": 0.24144522144522146,
+        "AR10": 0.25417249417249416,
+        "AR100": 0.25417249417249416,
+        "AR_small": -1.0,
+        "AR_medium": 0.5,
+        "AR_large": 0.18843304843304842
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.5501585602760315,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [],
+        "07_05_39_937.png": [],
+        "07_08_09_500.png": [],
+        "07_10_26_890.png": [
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.2996109127998352,
+            "agreement": 1
+          }
+        ],
+        "07_11_54_109.png": [],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.5084945559501648,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [],
+        "07_16_10_859.png": [
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.2547251582145691,
+            "agreement": 1
+          }
+        ],
+        "07_18_31_296.png": [],
+        "07_18_35_843.png": [],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "Tin",
+            "confidence": 0.39820143580436707,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.324712336063385,
+            "agreement": 1
+          }
+        ],
+        "07_20_56_703.png": [
+          {
+            "raw_class": "Cans",
+            "confidence": 0.6431189179420471,
+            "agreement": 1
+          }
+        ],
+        "07_22_27_687.png": [],
+        "07_22_34_546.png": [],
+        "07_24_01_046.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.8819958567619324,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.8305964469909668,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.32872679829597473,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.2519015669822693,
+            "agreement": 1
+          }
+        ],
+        "07_24_27_343.png": [],
+        "07_26_31_015.png": [],
+        "07_27_15_531.png": [],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.8159528970718384,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.47155115008354187,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.3745196461677551,
+            "agreement": 1
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6975476145744324,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.6423820853233337,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.3939368426799774,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [],
+        "07_34_05_062.png": [],
+        "07_35_38_343.png": [
+          {
+            "raw_class": "dagger",
+            "confidence": 0.3779633343219757,
+            "agreement": 1
+          }
+        ],
+        "08_55_09_862.png": [],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.3205016851425171,
+            "agreement": 1
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.5906291007995605,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.2827790081501007,
+            "agreement": 1
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.8938228487968445,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.7700281143188477,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.43158167600631714,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.36584848165512085,
+            "agreement": 1
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9938318729400635,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.7935026288032532,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.6537339687347412,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.292977511882782,
+            "agreement": 1
+          }
+        ]
+      }
+    },
+    "YOLO26s": {
+      "model_size_mb": 76.65942859649658,
+      "latency_ms_trimmed_mean": 85.44310417103891,
+      "latency_ms_raw": [
+        118.56500001158565,
+        85.01709997653961,
+        110.67670001648366,
+        93.86219992302358,
+        94.19209999032319,
+        98.42070005834103,
+        72.35149992629886,
+        73.14460002817214,
+        89.12889997009188,
+        80.06449998356402,
+        81.05749997776002,
+        93.90009997878224,
+        77.03859999310225,
+        107.20960004255176,
+        96.73740004654974,
+        79.54659999813884,
+        101.7379000550136,
+        77.47290004044771,
+        81.18269999977201,
+        73.26139998622239,
+        81.21970004867762,
+        96.51619999203831,
+        81.69040002394468,
+        85.8758999966085,
+        78.40080000460148,
+        69.64289990719408,
+        69.9146999977529,
+        72.70550006069243,
+        94.90959998220205,
+        83.55119999032468
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 2.6110026041666665,
+      "peak_memory_delta_mb_raw": [
+        13.140625,
+        2.9140625,
+        7.2109375,
+        2.86328125,
+        0.00390625,
+        1.34375,
+        1.0546875,
+        1.7421875,
+        6.6328125,
+        1.0234375,
+        0.00390625,
+        0.93359375,
+        1.0078125,
+        6.58984375,
+        0.00390625,
+        5.5625,
+        3.046875,
+        6.1015625,
+        2.59375,
+        5.26953125,
+        0.00390625,
+        6.15234375,
+        0.41796875,
+        6.0078125,
+        0.00390625,
+        0.00390625,
+        1.0390625,
+        1.484375,
+        0.00390625,
+        5.5
+      ],
+      "map": {
+        "AP": 0.3315331533153315,
+        "AP50": 0.4154665466546654,
+        "AP75": 0.4154665466546654,
+        "AP_small": -1.0,
+        "AP_medium": 0.4666666666666666,
+        "AP_large": 0.3213971397139714,
+        "AR1": 0.33610722610722615,
+        "AR10": 0.3542890442890443,
+        "AR100": 0.3542890442890443,
+        "AR_small": -1.0,
+        "AR_medium": 0.4666666666666667,
+        "AR_large": 0.333019943019943
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.5988654494285583,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.2865007817745209,
+            "agreement": 1
+          }
+        ],
+        "07_03_17_890.png": [],
+        "07_05_39_468.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.7912149429321289,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.6977713108062744,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.6796901822090149,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_937.png": [],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.32875093817710876,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.38895612955093384,
+            "agreement": 1
+          }
+        ],
+        "07_11_54_109.png": [],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.33892083168029785,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [],
+        "07_16_10_859.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.35676607489585876,
+            "agreement": 1
+          }
+        ],
+        "07_18_31_296.png": [
+          {
+            "raw_class": "Cans",
+            "confidence": 0.5521936416625977,
+            "agreement": 1
+          }
+        ],
+        "07_18_35_843.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.4600730240345001,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.29271095991134644,
+            "agreement": 1
+          }
+        ],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "Tin",
+            "confidence": 0.7350493669509888,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.3599088788032532,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.34033504128456116,
+            "agreement": 1
+          }
+        ],
+        "07_20_56_703.png": [
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9485338926315308,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.8555321097373962,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.40644654631614685,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.31728601455688477,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.28300291299819946,
+            "agreement": 1
+          }
+        ],
+        "07_22_27_687.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.7289620637893677,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.3832424283027649,
+            "agreement": 1
+          }
+        ],
+        "07_22_34_546.png": [],
+        "07_24_01_046.png": [],
+        "07_24_27_343.png": [
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.36431750655174255,
+            "agreement": 1
+          }
+        ],
+        "07_26_31_015.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.7722911834716797,
+            "agreement": 1
+          }
+        ],
+        "07_27_15_531.png": [
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.7867119908332825,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.7215224504470825,
+            "agreement": 1
+          }
+        ],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "dagger",
+            "confidence": 0.865196943283081,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7464274168014526,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.2889159321784973,
+            "agreement": 1
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "Cans",
+            "confidence": 0.4106605350971222,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.8393885493278503,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3574366569519043,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.34846031665802,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.34586167335510254,
+            "agreement": 1
+          }
+        ],
+        "07_34_05_062.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.31128162145614624,
+            "agreement": 1
+          }
+        ],
+        "07_35_38_343.png": [
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.43421751260757446,
+            "agreement": 1
+          }
+        ],
+        "08_55_09_862.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9003871083259583,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.5552927255630493,
+            "agreement": 1
+          }
+        ],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.7807725667953491,
+            "agreement": 1
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9663819670677185,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9510061144828796,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.895725667476654,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.7460037469863892,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.6486291289329529,
+            "agreement": 1
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9594749808311462,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9542025923728943,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.9195159673690796,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.8677704930305481,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.3900564908981323,
+            "agreement": 1
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9586976170539856,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9421241283416748,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.911286473274231,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.8901591300964355,
+            "agreement": 1
+          }
+        ]
+      }
+    },
+    "RF-DETR_Nano": {
+      "model_size_mb": 116.4446668624878,
+      "latency_ms_trimmed_mean": 232.43799999666712,
+      "latency_ms_raw": [
+        383.6290000472218,
+        205.2665000082925,
+        216.98729996569455,
+        255.81210001837462,
+        226.9170000217855,
+        212.65489992219955,
+        278.7639999296516,
+        215.94079991336912,
+        227.8435000916943,
+        217.4481999827549,
+        210.91920009348541,
+        212.38939999602735,
+        222.04339993186295,
+        230.22090003360063,
+        244.86590002197772,
+        267.43100001476705,
+        251.48420000914484,
+        227.15799999423325,
+        230.24800000712276,
+        233.84900006931275,
+        232.81469999346882,
+        257.95529992319643,
+        238.2616000249982,
+        234.6798999933526,
+        213.5445000603795,
+        223.10179995838553,
+        238.96220000460744,
+        229.58749998360872,
+        235.8363000676036,
+        260.29499992728233
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 4.842610677083333,
+      "peak_memory_delta_mb_raw": [
+        19.1171875,
+        0.44921875,
+        2.5546875,
+        4.76953125,
+        2.98046875,
+        9.6171875,
+        9.53125,
+        0.4609375,
+        2.03515625,
+        8.26171875,
+        0.12890625,
+        2.23046875,
+        2.52734375,
+        2.45703125,
+        4.78125,
+        9.75,
+        9.79296875,
+        7.41796875,
+        1.28125,
+        8.49609375,
+        1.45703125,
+        2.5234375,
+        5.4296875,
+        1.39453125,
+        7.23828125,
+        0.8203125,
+        3.40234375,
+        8.69921875,
+        9.359375,
+        6.95703125
+      ],
+      "map": {
+        "AP": 0.42030653885620956,
+        "AP50": 0.4998116136516819,
+        "AP75": 0.49261089357967475,
+        "AP_small": -1.0,
+        "AP_medium": 0.4166666666666666,
+        "AP_large": 0.4061612372598998,
+        "AR1": 0.4295104895104895,
+        "AR10": 0.4640559440559441,
+        "AR100": 0.4640559440559441,
+        "AR_small": -1.0,
+        "AR_medium": 0.5333333333333333,
+        "AR_large": 0.4542165242165242
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [
+          {
+            "raw_class": "Tin",
+            "confidence": 0.8333871960639954,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.7999167442321777,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.484686017036438,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.34421485662460327,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.30414578318595886,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.30167606472969055,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.2966115176677704,
+            "agreement": 1
+          }
+        ],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9652678370475769,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.8662135601043701,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.8323494791984558,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.7420017719268799,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.7099605798721313,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6978934407234192,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.6628226637840271,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.5911316871643066,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.5508646965026855,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.29645267128944397,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.25416383147239685,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_937.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.5630354285240173,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.5323187708854675,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.5092639923095703,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.37358394265174866,
+            "agreement": 1
+          },
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.3299020528793335,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.3065474033355713,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.26024532318115234,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.2545210123062134,
+            "agreement": 1
+          }
+        ],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6525976657867432,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.5901221632957458,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.3306097388267517,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.5055040121078491,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.4993096590042114,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.46593302488327026,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.26119518280029297,
+            "agreement": 1
+          }
+        ],
+        "07_11_54_109.png": [
+          {
+            "raw_class": "Tin",
+            "confidence": 0.43967968225479126,
+            "agreement": 1
+          }
+        ],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9039974212646484,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.813209593296051,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.7668760418891907,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.6891737580299377,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.4021014869213104,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.3588683307170868,
+            "agreement": 1
+          }
+        ],
+        "07_16_10_859.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9107239246368408,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.46265190839767456,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.41513141989707947,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.3674454689025879,
+            "agreement": 1
+          }
+        ],
+        "07_18_31_296.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.5252889394760132,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.40320929884910583,
+            "agreement": 1
+          }
+        ],
+        "07_18_35_843.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.8810734748840332,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.2978276312351227,
+            "agreement": 1
+          }
+        ],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.8755125403404236,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.5837523937225342,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.5538011789321899,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.5044792890548706,
+            "agreement": 1
+          }
+        ],
+        "07_20_56_703.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.8439674973487854,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7673050761222839,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.6344965696334839,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.626082181930542,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.4242994785308838,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.3572523295879364,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.32484495639801025,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.2875209152698517,
+            "agreement": 1
+          }
+        ],
+        "07_22_27_687.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9205138683319092,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.8091899156570435,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.7803778648376465,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7536364197731018,
+            "agreement": 1
+          }
+        ],
+        "07_22_34_546.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.8604394793510437,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.8207540512084961,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.6646336317062378,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.40404438972473145,
+            "agreement": 1
+          }
+        ],
+        "07_24_01_046.png": [
+          {
+            "raw_class": "Tin",
+            "confidence": 0.6904169917106628,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.6456394195556641,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.43398579955101013,
+            "agreement": 1
+          }
+        ],
+        "07_24_27_343.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7053071856498718,
+            "agreement": 1
+          },
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.6532634496688843,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.44298189878463745,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.25140222907066345,
+            "agreement": 1
+          }
+        ],
+        "07_26_31_015.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9175698757171631,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.6357037425041199,
+            "agreement": 1
+          }
+        ],
+        "07_27_15_531.png": [
+          {
+            "raw_class": "Tin",
+            "confidence": 0.6951040625572205,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.5902488827705383,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3299929201602936,
+            "agreement": 1
+          }
+        ],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9445735216140747,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9246209859848022,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.8248222470283508,
+            "agreement": 1
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6668678522109985,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.352753221988678,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.33851322531700134,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.33818182349205017,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.30891910195350647,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.890850841999054,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.7434707880020142,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.5242456793785095,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.40216943621635437,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.32219427824020386,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.31074830889701843,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.28294193744659424,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.2811625003814697,
+            "agreement": 1
+          }
+        ],
+        "07_34_05_062.png": [],
+        "07_35_38_343.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.7858878970146179,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.571688711643219,
+            "agreement": 1
+          }
+        ],
+        "08_55_09_862.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.5348479151725769,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.3989960849285126,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.3599812388420105,
+            "agreement": 1
+          }
+        ],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.8833121657371521,
+            "agreement": 1
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9564141631126404,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9052342772483826,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.8955337405204773,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.7010689377784729,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.3612981140613556,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.2708373963832855,
+            "agreement": 1
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9424869418144226,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9294984340667725,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.8978139758110046,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.5925431847572327,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.5076076984405518,
+            "agreement": 1
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.9399873614311218,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9290048480033875,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.8588007688522339,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.7987354397773743,
+            "agreement": 1
+          }
+        ]
+      }
+    },
+    "Faster_R-CNN": {
+      "model_size_mb": 158.2635736465454,
+      "latency_ms_trimmed_mean": 2388.697337490157,
+      "latency_ms_raw": [
+        2414.6911000134423,
+        2853.8813999621198,
+        2274.414899991825,
+        2582.3641000315547,
+        2087.621699902229,
+        2276.516899932176,
+        2345.370600000024,
+        2557.1921999799088,
+        2030.2772999275476,
+        2310.875999974087,
+        2281.774300034158,
+        2722.787900012918,
+        2759.614699985832,
+        2517.288399976678,
+        2011.3700999645516,
+        2287.1388000203297,
+        2998.797299922444,
+        2243.7757999869063,
+        2670.3168000094593,
+        2233.461699914187,
+        2506.3518000533804,
+        2145.26040002238,
+        2041.5185999590904,
+        2057.1900999639183,
+        2315.413099946454,
+        2768.3871999615803,
+        2473.381599993445,
+        2662.103799986653,
+        2388.9112999895588,
+        2214.9181000422686
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 334.1943359375,
+      "peak_memory_delta_mb_raw": [
+        403.84375,
+        403.703125,
+        225.70703125,
+        431.83203125,
+        275.4765625,
+        281.60546875,
+        328.81640625,
+        392.9921875,
+        245.984375,
+        301.08203125,
+        361.52734375,
+        430.25390625,
+        367.35546875,
+        375.71875,
+        213.078125,
+        277.2265625,
+        385.13671875,
+        269.65625,
+        466.26171875,
+        280.17578125,
+        404.4375,
+        357.5,
+        221.34375,
+        236.54296875,
+        296.8203125,
+        391.64453125,
+        305.06640625,
+        340.67578125,
+        365.68359375,
+        371.9921875
+      ],
+      "map": {
+        "AP": 0.3619040063346993,
+        "AP50": 0.4363275613275613,
+        "AP75": 0.43155833440486907,
+        "AP_small": -1.0,
+        "AP_medium": 0.4499999999999999,
+        "AP_large": 0.3434538267444499,
+        "AR1": 0.41361305361305367,
+        "AR10": 0.4396736596736597,
+        "AR100": 0.4396736596736597,
+        "AR_small": -1.0,
+        "AR_medium": 0.6,
+        "AR_large": 0.4355270655270655
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.9823914170265198,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.9547716975212097,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6096553206443787,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.5943992733955383,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.4122660458087921,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3260273337364197,
+            "agreement": 1
+          }
+        ],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.795509934425354,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.7112509608268738,
+            "agreement": 1
+          },
+          {
+            "raw_class": "knife",
+            "confidence": 0.36921676993370056,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.3548663556575775,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3390408158302307,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.332163542509079,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [
+          {
+            "raw_class": "Cans",
+            "confidence": 0.8781373500823975,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.6314910650253296,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.6216228604316711,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.6157431602478027,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.4957968294620514,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.47824937105178833,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.4323822259902954,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.4183734357357025,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.37799495458602905,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.36650052666664124,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.3497568368911743,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_937.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.40043672919273376,
+            "agreement": 1
+          }
+        ],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "blade",
+            "confidence": 0.7182554602622986,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.2703897953033447,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9708309769630432,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7196090221405029,
+            "agreement": 1
+          }
+        ],
+        "07_11_54_109.png": [
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.47631600499153137,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.2894665598869324,
+            "agreement": 1
+          },
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.25836750864982605,
+            "agreement": 1
+          }
+        ],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.9593411087989807,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.921727180480957,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.7938507795333862,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.7297362089157104,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.659380316734314,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.4922558069229126,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.4499243497848511,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.41298747062683105,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.6802565455436707,
+            "agreement": 1
+          }
+        ],
+        "07_16_10_859.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9400144219398499,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.8449378609657288,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7935537099838257,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.652178943157196,
+            "agreement": 1
+          }
+        ],
+        "07_18_31_296.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.874059796333313,
+            "agreement": 1
+          }
+        ],
+        "07_18_35_843.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6716110110282898,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6590757369995117,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.555031418800354,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.4596322774887085,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3088468909263611,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.2567020356655121,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.25425320863723755,
+            "agreement": 1
+          }
+        ],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9685521721839905,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.8711015582084656,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.836498498916626,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.440571129322052,
+            "agreement": 1
+          }
+        ],
+        "07_20_56_703.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9631029963493347,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9443500638008118,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.8001152873039246,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.7957020998001099,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.40046149492263794,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.38085049390792847,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.27467674016952515,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.25504180788993835,
+            "agreement": 1
+          }
+        ],
+        "07_22_27_687.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7785030007362366,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6996523141860962,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.5279488563537598,
+            "agreement": 1
+          }
+        ],
+        "07_22_34_546.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9273315668106079,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.8340175747871399,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.6385786533355713,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.30712923407554626,
+            "agreement": 1
+          }
+        ],
+        "07_24_01_046.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9388675689697266,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.5790327787399292,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.48123112320899963,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.3126017153263092,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.2596467435359955,
+            "agreement": 1
+          }
+        ],
+        "07_24_27_343.png": [
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.6220497488975525,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.4066893756389618,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.25417640805244446,
+            "agreement": 1
+          }
+        ],
+        "07_26_31_015.png": [
+          {
+            "raw_class": "blade",
+            "confidence": 0.4301225543022156,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.4109405279159546,
+            "agreement": 1
+          }
+        ],
+        "07_27_15_531.png": [
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.8558427095413208,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6669664978981018,
+            "agreement": 1
+          }
+        ],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.8908279538154602,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.6370376944541931,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.6306979656219482,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.569648027420044,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.5107002854347229,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.3395136594772339,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.2785766124725342,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.2625521719455719,
+            "agreement": 1
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9113425016403198,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.7965771555900574,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.26347723603248596,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "blade",
+            "confidence": 0.8221434354782104,
+            "agreement": 1
+          },
+          {
+            "raw_class": "knife",
+            "confidence": 0.4546518325805664,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.40085917711257935,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.30806803703308105,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.2609785497188568,
+            "agreement": 1
+          }
+        ],
+        "07_34_05_062.png": [],
+        "07_35_38_343.png": [
+          {
+            "raw_class": "Tin",
+            "confidence": 0.4958202838897705,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.3007321059703827,
+            "agreement": 1
+          }
+        ],
+        "08_55_09_862.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9499145746231079,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.8948820233345032,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.8380171060562134,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.569151759147644,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.5148217082023621,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.2910611629486084,
+            "agreement": 1
+          }
+        ],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "blade",
+            "confidence": 0.3169482350349426,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.30963051319122314,
+            "agreement": 1
+          },
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.30111321806907654,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.2791737914085388,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.2651095688343048,
+            "agreement": 1
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "dagger",
+            "confidence": 0.9718068838119507,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9701886177062988,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9425185322761536,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.7363885045051575,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.3350268304347992,
+            "agreement": 1
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9887210726737976,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9794164896011353,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.950929582118988,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.9456123113632202,
+            "agreement": 1
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.9939001798629761,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9825725555419922,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9813573360443115,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9735928177833557,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9351388812065125,
+            "agreement": 1
+          }
+        ]
+      }
+    }
+  },
+  "4_ensemble": {
+    "YOLO26s+RF-DETR": {
+      "model_size_mb": 193.10409545898438,
+      "latency_ms_trimmed_mean": 345.99271248832036,
+      "latency_ms_raw": [
+        356.9742999970913,
+        362.0460999663919,
+        366.6929999599233,
+        406.84000006876886,
+        388.144199969247,
+        391.4774999720976,
+        357.4402999365702,
+        315.63830003142357,
+        354.26519997417927,
+        340.22530005313456,
+        324.90380003582686,
+        350.721099996008,
+        312.5791000202298,
+        382.2181998984888,
+        356.28109995741397,
+        358.87320002075285,
+        380.6237999815494,
+        324.37729998491704,
+        323.0896000750363,
+        373.4196999575943,
+        317.0564000029117,
+        361.0910000279546,
+        322.72870000451803,
+        327.5171999121085,
+        329.38050001394004,
+        320.6201000139117,
+        320.33479993697256,
+        317.8288999479264,
+        355.360500048846,
+        336.8114000186324
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 7.239583333333333,
+      "peak_memory_delta_mb_raw": [
+        11.94921875,
+        5.71484375,
+        10.2734375,
+        13.3515625,
+        9.0390625,
+        5.93359375,
+        0.00390625,
+        0.00390625,
+        4.14453125,
+        8.0546875,
+        6.28515625,
+        1.5625,
+        1.37109375,
+        13.4375,
+        6.8671875,
+        8.12890625,
+        13.59375,
+        4.4609375,
+        9.32421875,
+        8.03515625,
+        6.44921875,
+        11.57421875,
+        3.2421875,
+        2.546875,
+        5.94140625,
+        8.484375,
+        3.36328125,
+        10.984375,
+        13.23828125,
+        8.15234375
+      ],
+      "map": {
+        "AP": 0.39226208460006845,
+        "AP50": 0.4828165683701237,
+        "AP75": 0.4756158482981165,
+        "AP_small": -1.0,
+        "AP_medium": 0.38333333333333325,
+        "AP_large": 0.38948827575065204,
+        "AR1": 0.4372027972027972,
+        "AR10": 0.4372027972027972,
+        "AR100": 0.4372027972027972,
+        "AR_small": -1.0,
+        "AR_medium": 0.5,
+        "AR_large": 0.44361823361823366
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.2865007817745209,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.8333871960639954,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.5988654494285583,
+            "agreement": 2
+          }
+        ],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9652678370475769,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.6796901822090149,
+            "agreement": 2
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.6628226637840271,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.29645267128944397,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6978934407234192,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.25416383147239685,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.7912149429321289,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_937.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.26024532318115234,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.5630354285240173,
+            "agreement": 1
+          },
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.3299020528793335,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.5323187708854675,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.5092639923095703,
+            "agreement": 1
+          }
+        ],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.5901221632957458,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6525976657867432,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.32875093817710876,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.26119518280029297,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.38895612955093384,
+            "agreement": 2
+          }
+        ],
+        "07_11_54_109.png": [
+          {
+            "raw_class": "Tin",
+            "confidence": 0.43967968225479126,
+            "agreement": 1
+          }
+        ],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.813209593296051,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.33892083168029785,
+            "agreement": 2
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.4021014869213104,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.3588683307170868,
+            "agreement": 1
+          }
+        ],
+        "07_16_10_859.png": [
+          {
+            "raw_class": "Cans",
+            "confidence": 0.46265190839767456,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9107239246368408,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.41513141989707947,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.35676607489585876,
+            "agreement": 1
+          }
+        ],
+        "07_18_31_296.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.40320929884910583,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.5252889394760132,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.5521936416625977,
+            "agreement": 1
+          }
+        ],
+        "07_18_35_843.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.8810734748840332,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.29271095991134644,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.4600730240345001,
+            "agreement": 1
+          }
+        ],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.5044792890548706,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.3599088788032532,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.5837523937225342,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.34033504128456116,
+            "agreement": 1
+          }
+        ],
+        "07_20_56_703.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.28300291299819946,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.8439674973487854,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.6344965696334839,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.32484495639801025,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.4242994785308838,
+            "agreement": 2
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.40644654631614685,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.31728601455688477,
+            "agreement": 1
+          }
+        ],
+        "07_22_27_687.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.7803778648376465,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9205138683319092,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.7289620637893677,
+            "agreement": 1
+          }
+        ],
+        "07_22_34_546.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.6646336317062378,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.8604394793510437,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.40404438972473145,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.8207540512084961,
+            "agreement": 1
+          }
+        ],
+        "07_24_01_046.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.43398579955101013,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.6456394195556641,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.6904169917106628,
+            "agreement": 1
+          }
+        ],
+        "07_24_27_343.png": [
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.6532634496688843,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7053071856498718,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.44298189878463745,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.36431750655174255,
+            "agreement": 1
+          }
+        ],
+        "07_26_31_015.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9175698757171631,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.6357037425041199,
+            "agreement": 2
+          }
+        ],
+        "07_27_15_531.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.5902488827705383,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.7215224504470825,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.6951040625572205,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3299929201602936,
+            "agreement": 2
+          }
+        ],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7464274168014526,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.865196943283081,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.2889159321784973,
+            "agreement": 1
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.30891910195350647,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.33818182349205017,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6668678522109985,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.4106605350971222,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.33851322531700134,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.34586167335510254,
+            "agreement": 2
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.32219427824020386,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.31074830889701843,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.5242456793785095,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3574366569519043,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.8393885493278503,
+            "agreement": 1
+          }
+        ],
+        "07_34_05_062.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.31128162145614624,
+            "agreement": 1
+          }
+        ],
+        "07_35_38_343.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.7858878970146179,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.571688711643219,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.43421751260757446,
+            "agreement": 1
+          }
+        ],
+        "08_55_09_862.png": [
+          {
+            "raw_class": "blade",
+            "confidence": 0.3599812388420105,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.5348479151725769,
+            "agreement": 2
+          }
+        ],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.7807725667953491,
+            "agreement": 2
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.7460037469863892,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.7010689377784729,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.2708373963832855,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9564141631126404,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.8955337405204773,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9052342772483826,
+            "agreement": 2
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.5925431847572327,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.8978139758110046,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9424869418144226,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9294984340667725,
+            "agreement": 2
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.8901591300964355,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.8588007688522339,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9290048480033875,
+            "agreement": 2
+          }
+        ]
+      }
+    },
+    "YOLO26s+FasterRCNN": {
+      "model_size_mb": 234.923002243042,
+      "latency_ms_trimmed_mean": 2247.03470832416,
+      "latency_ms_raw": [
+        2349.109899951145,
+        2846.544499974698,
+        2106.290099909529,
+        2567.5573999760672,
+        1951.536800013855,
+        2321.2282999884337,
+        2269.2201000172645,
+        2428.8373000454158,
+        2027.6552001014352,
+        2055.503800045699,
+        1803.5139000276104,
+        2345.587500021793,
+        2108.7630999973044,
+        1934.2155999038368,
+        1757.8787000384182,
+        1896.0940999677405,
+        2339.088900014758,
+        1942.4736000364646,
+        2179.8951999517158,
+        1959.5173000125214,
+        2296.9168999698013,
+        2172.8303999407217,
+        2371.9012000365183,
+        2268.8439999474213,
+        2571.372599923052,
+        2830.5285000242293,
+        2560.6156999710947,
+        2560.2822999935597,
+        2630.7805998949334,
+        2239.5898000104353
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 306.7936197916667,
+      "peak_memory_delta_mb_raw": [
+        401.8359375,
+        473.734375,
+        143.29296875,
+        352.75,
+        258.765625,
+        280.6171875,
+        298.32421875,
+        296.84375,
+        205.2265625,
+        273.2734375,
+        299.58203125,
+        427.4609375,
+        369.125,
+        279.8203125,
+        219.11328125,
+        273.0703125,
+        378.8125,
+        224.40234375,
+        364.421875,
+        258.5390625,
+        295.92578125,
+        278.90234375,
+        235.2734375,
+        242.30078125,
+        290.5546875,
+        412.0703125,
+        404.140625,
+        343.62109375,
+        369.52734375,
+        292.6171875
+      ],
+      "map": {
+        "AP": 0.278794504450445,
+        "AP50": 0.35247899789979,
+        "AP75": 0.34485448544854486,
+        "AP_small": -1.0,
+        "AP_medium": 0.3333333333333333,
+        "AP_large": 0.3171921656451359,
+        "AR1": 0.4005827505827506,
+        "AR10": 0.4005827505827506,
+        "AR100": 0.4005827505827506,
+        "AR_small": -1.0,
+        "AR_medium": 0.4666666666666667,
+        "AR_large": 0.40997150997151
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.2865007817745209,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.5943992733955383,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.4122660458087921,
+            "agreement": 2
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6096553206443787,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3260273337364197,
+            "agreement": 1
+          }
+        ],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.795509934425354,
+            "agreement": 1
+          },
+          {
+            "raw_class": "knife",
+            "confidence": 0.36921676993370056,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.7112509608268738,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3390408158302307,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.6216228604316711,
+            "agreement": 2
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.3497568368911743,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.6314910650253296,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.4183734357357025,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.8781373500823975,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.6157431602478027,
+            "agreement": 2
+          }
+        ],
+        "07_05_39_937.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.40043672919273376,
+            "agreement": 1
+          }
+        ],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "blade",
+            "confidence": 0.7182554602622986,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.2703897953033447,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.32875093817710876,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.38895612955093384,
+            "agreement": 2
+          }
+        ],
+        "07_11_54_109.png": [
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.25836750864982605,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.2894665598869324,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.47631600499153137,
+            "agreement": 1
+          }
+        ],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.9593411087989807,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.659380316734314,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.33892083168029785,
+            "agreement": 2
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.4922558069229126,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.7938507795333862,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.6802565455436707,
+            "agreement": 1
+          }
+        ],
+        "07_16_10_859.png": [
+          {
+            "raw_class": "blade",
+            "confidence": 0.8449378609657288,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9400144219398499,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.35676607489585876,
+            "agreement": 1
+          }
+        ],
+        "07_18_31_296.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.874059796333313,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.5521936416625977,
+            "agreement": 1
+          }
+        ],
+        "07_18_35_843.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.4596322774887085,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.555031418800354,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.2567020356655121,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6716110110282898,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.29271095991134644,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3088468909263611,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.4600730240345001,
+            "agreement": 1
+          }
+        ],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.440571129322052,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.3599088788032532,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.7350493669509888,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.34033504128456116,
+            "agreement": 1
+          }
+        ],
+        "07_20_56_703.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.27467674016952515,
+            "agreement": 2
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.8001152873039246,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9631029963493347,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.7957020998001099,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.8555321097373962,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9443500638008118,
+            "agreement": 2
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.40046149492263794,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.31728601455688477,
+            "agreement": 2
+          }
+        ],
+        "07_22_27_687.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7785030007362366,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.7289620637893677,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.5279488563537598,
+            "agreement": 1
+          }
+        ],
+        "07_22_34_546.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.30712923407554626,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9273315668106079,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.6385786533355713,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.8340175747871399,
+            "agreement": 1
+          }
+        ],
+        "07_24_01_046.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.5790327787399292,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9388675689697266,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.3126017153263092,
+            "agreement": 1
+          }
+        ],
+        "07_24_27_343.png": [
+          {
+            "raw_class": "blade",
+            "confidence": 0.4066893756389618,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.6220497488975525,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.25417640805244446,
+            "agreement": 2
+          }
+        ],
+        "07_26_31_015.png": [
+          {
+            "raw_class": "blade",
+            "confidence": 0.4301225543022156,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.4109405279159546,
+            "agreement": 2
+          }
+        ],
+        "07_27_15_531.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6669664978981018,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.7215224504470825,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.7867119908332825,
+            "agreement": 2
+          }
+        ],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.2625521719455719,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.6370376944541931,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.2889159321784973,
+            "agreement": 2
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7464274168014526,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.5107002854347229,
+            "agreement": 2
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.569648027420044,
+            "agreement": 1
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.7965771555900574,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9113425016403198,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.4106605350971222,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.34586167335510254,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.2609785497188568,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.30806803703308105,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3574366569519043,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.34846031665802,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.40085917711257935,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.8393885493278503,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.8221434354782104,
+            "agreement": 1
+          },
+          {
+            "raw_class": "knife",
+            "confidence": 0.4546518325805664,
+            "agreement": 1
+          }
+        ],
+        "07_34_05_062.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.31128162145614624,
+            "agreement": 1
+          }
+        ],
+        "07_35_38_343.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.3007321059703827,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.4958202838897705,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.43421751260757446,
+            "agreement": 1
+          }
+        ],
+        "08_55_09_862.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.8948820233345032,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9003871083259583,
+            "agreement": 2
+          }
+        ],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.30963051319122314,
+            "agreement": 1
+          },
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.30111321806907654,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.2651095688343048,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.2791737914085388,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.3169482350349426,
+            "agreement": 1
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.3350268304347992,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.7363885045051575,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9425185322761536,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.895725667476654,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9510061144828796,
+            "agreement": 2
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.8677704930305481,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.9195159673690796,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9542025923728943,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9594749808311462,
+            "agreement": 2
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.8901591300964355,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9586976170539856,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9421241283416748,
+            "agreement": 2
+          }
+        ]
+      }
+    },
+    "RF-DETR+FasterRCNN": {
+      "model_size_mb": 274.7082405090332,
+      "latency_ms_trimmed_mean": 2419.805116674979,
+      "latency_ms_raw": [
+        2366.2780999438837,
+        3078.4910999936983,
+        2083.4375000558794,
+        2826.2657000450417,
+        2344.243900035508,
+        2484.0741000371054,
+        2581.976899993606,
+        2746.138699934818,
+        2186.5620999597013,
+        2664.912100066431,
+        2396.3588000042364,
+        2891.0119000356644,
+        2904.243499971926,
+        2540.7644999213517,
+        2258.9712000917643,
+        2506.3179000280797,
+        3095.9841000149027,
+        2525.3037000074983,
+        2751.1677000438794,
+        2292.922400054522,
+        2455.2985000191256,
+        2217.045300058089,
+        2160.6619999511167,
+        1900.65379999578,
+        2100.1051999628544,
+        2241.422799997963,
+        2176.809399970807,
+        2277.272399980575,
+        2063.6393000604585,
+        2043.2694000191987
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 309.1194661458333,
+      "peak_memory_delta_mb_raw": [
+        323.01171875,
+        456.49609375,
+        141.9375,
+        360.640625,
+        316.08203125,
+        273.671875,
+        283.046875,
+        274.61328125,
+        246.85546875,
+        280.3828125,
+        355.38671875,
+        440.77734375,
+        377.4765625,
+        321.74609375,
+        247.2734375,
+        308.74609375,
+        425.2265625,
+        237.81640625,
+        512.28125,
+        243.26171875,
+        347.92578125,
+        272.203125,
+        300.43359375,
+        246.62890625,
+        293.6796875,
+        414.046875,
+        308.6171875,
+        327.6015625,
+        252.0390625,
+        261.53125
+      ],
+      "map": {
+        "AP": 0.3795363822096495,
+        "AP50": 0.45374218094078317,
+        "AP75": 0.43750173336661397,
+        "AP_small": -1.0,
+        "AP_medium": 0.4166666666666666,
+        "AP_large": 0.36404562678490066,
+        "AR1": 0.46046620046620046,
+        "AR10": 0.46046620046620046,
+        "AR100": 0.46046620046620046,
+        "AR_small": -1.0,
+        "AR_medium": 0.5333333333333333,
+        "AR_large": 0.46834757834757834
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.484686017036438,
+            "agreement": 2
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.4122660458087921,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.5943992733955383,
+            "agreement": 2
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6096553206443787,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3260273337364197,
+            "agreement": 1
+          }
+        ],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.795509934425354,
+            "agreement": 2
+          },
+          {
+            "raw_class": "knife",
+            "confidence": 0.36921676993370056,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.7112509608268738,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3390408158302307,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.6216228604316711,
+            "agreement": 2
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.3497568368911743,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.6314910650253296,
+            "agreement": 2
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6978934407234192,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.25416383147239685,
+            "agreement": 2
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.29645267128944397,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.4183734357357025,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.6157431602478027,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_937.png": [
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.3299020528793335,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.26024532318115234,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.5630354285240173,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.40043672919273376,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.5092639923095703,
+            "agreement": 1
+          }
+        ],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.5901221632957458,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.2703897953033447,
+            "agreement": 2
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.7182554602622986,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.26119518280029297,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.5055040121078491,
+            "agreement": 2
+          }
+        ],
+        "07_11_54_109.png": [
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.25836750864982605,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.2894665598869324,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.43967968225479126,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.47631600499153137,
+            "agreement": 1
+          }
+        ],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.813209593296051,
+            "agreement": 2
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.4021014869213104,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.659380316734314,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9039974212646484,
+            "agreement": 2
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.4922558069229126,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.7938507795333862,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.3588683307170868,
+            "agreement": 2
+          }
+        ],
+        "07_16_10_859.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.41513141989707947,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.8449378609657288,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9107239246368408,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.46265190839767456,
+            "agreement": 1
+          }
+        ],
+        "07_18_31_296.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.40320929884910583,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.5252889394760132,
+            "agreement": 2
+          }
+        ],
+        "07_18_35_843.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.4596322774887085,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.555031418800354,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.2567020356655121,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6716110110282898,
+            "agreement": 2
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3088468909263611,
+            "agreement": 1
+          }
+        ],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.5044792890548706,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.836498498916626,
+            "agreement": 2
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.440571129322052,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.5837523937225342,
+            "agreement": 2
+          }
+        ],
+        "07_20_56_703.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.27467674016952515,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.6344965696334839,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.4242994785308838,
+            "agreement": 2
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.8439674973487854,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.32484495639801025,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.40046149492263794,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.8001152873039246,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.38085049390792847,
+            "agreement": 1
+          }
+        ],
+        "07_22_27_687.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.7803778648376465,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7785030007362366,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.5279488563537598,
+            "agreement": 1
+          }
+        ],
+        "07_22_34_546.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.30712923407554626,
+            "agreement": 2
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.8604394793510437,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.8207540512084961,
+            "agreement": 2
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9273315668106079,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.40404438972473145,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.6385786533355713,
+            "agreement": 1
+          }
+        ],
+        "07_24_01_046.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.5790327787399292,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.6904169917106628,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.43398579955101013,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.6456394195556641,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.3126017153263092,
+            "agreement": 1
+          }
+        ],
+        "07_24_27_343.png": [
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.6220497488975525,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.44298189878463745,
+            "agreement": 1
+          },
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.6532634496688843,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7053071856498718,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.25417640805244446,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.4066893756389618,
+            "agreement": 1
+          }
+        ],
+        "07_26_31_015.png": [
+          {
+            "raw_class": "blade",
+            "confidence": 0.4301225543022156,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9175698757171631,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.4109405279159546,
+            "agreement": 2
+          }
+        ],
+        "07_27_15_531.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.5902488827705383,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.6951040625572205,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3299929201602936,
+            "agreement": 2
+          }
+        ],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.2625521719455719,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.6370376944541931,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.6306979656219482,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.8908279538154602,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.5107002854347229,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.569648027420044,
+            "agreement": 1
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.30891910195350647,
+            "agreement": 2
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6668678522109985,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.33851322531700134,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.33818182349205017,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.890850841999054,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.31074830889701843,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.40085917711257935,
+            "agreement": 2
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.2609785497188568,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.30806803703308105,
+            "agreement": 2
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.7434707880020142,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.8221434354782104,
+            "agreement": 1
+          },
+          {
+            "raw_class": "knife",
+            "confidence": 0.4546518325805664,
+            "agreement": 1
+          }
+        ],
+        "07_34_05_062.png": [],
+        "07_35_38_343.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.7858878970146179,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.3007321059703827,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.4958202838897705,
+            "agreement": 1
+          }
+        ],
+        "08_55_09_862.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.8948820233345032,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.3599812388420105,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.5348479151725769,
+            "agreement": 2
+          }
+        ],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.30963051319122314,
+            "agreement": 1
+          },
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.30111321806907654,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.2651095688343048,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.2791737914085388,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.3169482350349426,
+            "agreement": 1
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9425185322761536,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.8955337405204773,
+            "agreement": 2
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.3350268304347992,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.7010689377784729,
+            "agreement": 2
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.2708373963832855,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9052342772483826,
+            "agreement": 2
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.5925431847572327,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.8978139758110046,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9424869418144226,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9294984340667725,
+            "agreement": 2
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.9399873614311218,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.8588007688522339,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9290048480033875,
+            "agreement": 2
+          }
+        ]
+      }
+    },
+    "YOLO26s+RF-DETR+FasterRCNN": {
+      "model_size_mb": 351.3676691055298,
+      "latency_ms_trimmed_mean": 2567.011666678203,
+      "latency_ms_raw": [
+        2341.785699944012,
+        2537.6838000956923,
+        1913.2109000347555,
+        2464.2502000788227,
+        2057.3357000248507,
+        2390.983800054528,
+        2552.043000003323,
+        2716.1952999886125,
+        2309.493300039321,
+        2492.028300068341,
+        2395.4262000042945,
+        3037.7356000244617,
+        2982.127399998717,
+        2676.1037000687793,
+        2379.506800090894,
+        2425.921200076118,
+        3074.3380999192595,
+        2678.932699956931,
+        2990.60759996064,
+        2527.1966999862343,
+        2580.1430999999866,
+        2554.2456000111997,
+        2510.7187998946756,
+        2342.12170005776,
+        2572.732900036499,
+        2962.2639999724925,
+        2840.5329999513924,
+        2852.344499900937,
+        2467.7667000796646,
+        2365.2248999569565
+      ],
+      "peak_memory_delta_mb_trimmed_mean": 313.0247395833333,
+      "peak_memory_delta_mb_raw": [
+        302.8671875,
+        418.0234375,
+        160.49609375,
+        355.2578125,
+        241.125,
+        293.5625,
+        283.32421875,
+        270.27734375,
+        183.9921875,
+        277.06640625,
+        353.03515625,
+        410.8046875,
+        360.76171875,
+        376.8125,
+        205.27734375,
+        375.05859375,
+        433.96875,
+        226.62109375,
+        347.546875,
+        246.3125,
+        296.29296875,
+        286.9453125,
+        238.46484375,
+        237.01171875,
+        296.32421875,
+        427.09375,
+        429.1171875,
+        353.98046875,
+        380.03125,
+        285.0859375
+      ],
+      "map": {
+        "AP": 0.3355889897050066,
+        "AP50": 0.4099600243425152,
+        "AP75": 0.39213784738797763,
+        "AP_small": -1.0,
+        "AP_medium": 0.38333333333333325,
+        "AP_large": 0.3665046577757191,
+        "AR1": 0.4525874125874126,
+        "AR10": 0.4525874125874126,
+        "AR100": 0.4525874125874126,
+        "AR_small": -1.0,
+        "AR_medium": 0.5,
+        "AR_large": 0.4698290598290598
+      },
+      "raw_predictions": {
+        "05_43_54_156.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.2865007817745209,
+            "agreement": 3
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.5943992733955383,
+            "agreement": 2
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.4122660458087921,
+            "agreement": 3
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6096553206443787,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3260273337364197,
+            "agreement": 1
+          }
+        ],
+        "07_03_17_890.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.795509934425354,
+            "agreement": 2
+          },
+          {
+            "raw_class": "knife",
+            "confidence": 0.36921676993370056,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.7112509608268738,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3390408158302307,
+            "agreement": 1
+          }
+        ],
+        "07_05_39_468.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.6216228604316711,
+            "agreement": 3
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.3497568368911743,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.6314910650253296,
+            "agreement": 2
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6978934407234192,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.25416383147239685,
+            "agreement": 2
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.29645267128944397,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.4183734357357025,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.6157431602478027,
+            "agreement": 2
+          }
+        ],
+        "07_05_39_937.png": [
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.3299020528793335,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.26024532318115234,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.5630354285240173,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.40043672919273376,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.5092639923095703,
+            "agreement": 1
+          }
+        ],
+        "07_08_09_500.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.5901221632957458,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.7182554602622986,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.2703897953033447,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.32875093817710876,
+            "agreement": 1
+          }
+        ],
+        "07_10_26_890.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.26119518280029297,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.38895612955093384,
+            "agreement": 3
+          }
+        ],
+        "07_11_54_109.png": [
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.25836750864982605,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.2894665598869324,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.43967968225479126,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.47631600499153137,
+            "agreement": 1
+          }
+        ],
+        "07_13_25_812.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.813209593296051,
+            "agreement": 2
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.4021014869213104,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.659380316734314,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.33892083168029785,
+            "agreement": 3
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.4922558069229126,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.7938507795333862,
+            "agreement": 1
+          }
+        ],
+        "07_15_22_937.png": [
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.3588683307170868,
+            "agreement": 2
+          }
+        ],
+        "07_16_10_859.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.41513141989707947,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9107239246368408,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.46265190839767456,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.35676607489585876,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.8449378609657288,
+            "agreement": 1
+          }
+        ],
+        "07_18_31_296.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.40320929884910583,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.5252889394760132,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.5521936416625977,
+            "agreement": 1
+          }
+        ],
+        "07_18_35_843.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.4596322774887085,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.555031418800354,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.2567020356655121,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6716110110282898,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.29271095991134644,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3088468909263611,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.4600730240345001,
+            "agreement": 1
+          }
+        ],
+        "07_18_40_531.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.5044792890548706,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.440571129322052,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.5837523937225342,
+            "agreement": 3
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.3599088788032532,
+            "agreement": 3
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.34033504128456116,
+            "agreement": 1
+          }
+        ],
+        "07_20_56_703.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.27467674016952515,
+            "agreement": 2
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.8001152873039246,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.8439674973487854,
+            "agreement": 2
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.6344965696334839,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.32484495639801025,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.4242994785308838,
+            "agreement": 3
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.40046149492263794,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.31728601455688477,
+            "agreement": 2
+          }
+        ],
+        "07_22_27_687.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.7803778648376465,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7785030007362366,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.7289620637893677,
+            "agreement": 1
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.5279488563537598,
+            "agreement": 1
+          }
+        ],
+        "07_22_34_546.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.30712923407554626,
+            "agreement": 2
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.8604394793510437,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.8207540512084961,
+            "agreement": 2
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9273315668106079,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.40404438972473145,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.6385786533355713,
+            "agreement": 1
+          }
+        ],
+        "07_24_01_046.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.5790327787399292,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.6904169917106628,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.43398579955101013,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.6456394195556641,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.3126017153263092,
+            "agreement": 1
+          }
+        ],
+        "07_24_27_343.png": [
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.6220497488975525,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.44298189878463745,
+            "agreement": 1
+          },
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.6532634496688843,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7053071856498718,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.25417640805244446,
+            "agreement": 2
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.4066893756389618,
+            "agreement": 1
+          }
+        ],
+        "07_26_31_015.png": [
+          {
+            "raw_class": "blade",
+            "confidence": 0.4301225543022156,
+            "agreement": 1
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9175698757171631,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.4109405279159546,
+            "agreement": 3
+          }
+        ],
+        "07_27_15_531.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.5902488827705383,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.7215224504470825,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.6951040625572205,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3299929201602936,
+            "agreement": 3
+          }
+        ],
+        "07_30_44_000.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.2625521719455719,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.6370376944541931,
+            "agreement": 1
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.2889159321784973,
+            "agreement": 2
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.7464274168014526,
+            "agreement": 3
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.5107002854347229,
+            "agreement": 2
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.569648027420044,
+            "agreement": 1
+          }
+        ],
+        "07_30_58_343.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.30891910195350647,
+            "agreement": 2
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.6668678522109985,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Cans",
+            "confidence": 0.4106605350971222,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.33818182349205017,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.33851322531700134,
+            "agreement": 1
+          }
+        ],
+        "07_32_27_312.png": [
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.31074830889701843,
+            "agreement": 2
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.40085917711257935,
+            "agreement": 2
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.3574366569519043,
+            "agreement": 2
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.8221434354782104,
+            "agreement": 1
+          },
+          {
+            "raw_class": "knife",
+            "confidence": 0.4546518325805664,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.34586167335510254,
+            "agreement": 2
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.2609785497188568,
+            "agreement": 1
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.30806803703308105,
+            "agreement": 2
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.8393885493278503,
+            "agreement": 1
+          }
+        ],
+        "07_34_05_062.png": [
+          {
+            "raw_class": "scissors",
+            "confidence": 0.31128162145614624,
+            "agreement": 1
+          }
+        ],
+        "07_35_38_343.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.7858878970146179,
+            "agreement": 1
+          },
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.3007321059703827,
+            "agreement": 2
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.4958202838897705,
+            "agreement": 1
+          },
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.43421751260757446,
+            "agreement": 1
+          }
+        ],
+        "08_55_09_862.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.8948820233345032,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.3599812388420105,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.5348479151725769,
+            "agreement": 3
+          }
+        ],
+        "09_06_59_000.png": [
+          {
+            "raw_class": "SprayCans",
+            "confidence": 0.30963051319122314,
+            "agreement": 1
+          },
+          {
+            "raw_class": "PlasticBottle",
+            "confidence": 0.30111321806907654,
+            "agreement": 3
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.2651095688343048,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.2791737914085388,
+            "agreement": 1
+          },
+          {
+            "raw_class": "blade",
+            "confidence": 0.3169482350349426,
+            "agreement": 1
+          }
+        ],
+        "09_14_38_863.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.3350268304347992,
+            "agreement": 2
+          },
+          {
+            "raw_class": "VacuumCup",
+            "confidence": 0.9425185322761536,
+            "agreement": 3
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.8955337405204773,
+            "agreement": 3
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.7010689377784729,
+            "agreement": 2
+          },
+          {
+            "raw_class": "GlassBottle",
+            "confidence": 0.2708373963832855,
+            "agreement": 1
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9052342772483826,
+            "agreement": 3
+          }
+        ],
+        "09_17_22_439.png": [
+          {
+            "raw_class": "CartonDrinks",
+            "confidence": 0.5925431847572327,
+            "agreement": 3
+          },
+          {
+            "raw_class": "dagger",
+            "confidence": 0.8978139758110046,
+            "agreement": 3
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.9424869418144226,
+            "agreement": 3
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9294984340667725,
+            "agreement": 3
+          }
+        ],
+        "09_23_50_126.png": [
+          {
+            "raw_class": "SwissArmyKnife",
+            "confidence": 0.8901591300964355,
+            "agreement": 3
+          },
+          {
+            "raw_class": "scissors",
+            "confidence": 0.8588007688522339,
+            "agreement": 3
+          },
+          {
+            "raw_class": "Tin",
+            "confidence": 0.9290048480033875,
+            "agreement": 3
+          }
+        ]
+      }
+    }
+  }
+}
