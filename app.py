@@ -21,6 +21,7 @@ docs/experiment_design.md「その後の計画」参照）。
 """
 from __future__ import annotations
 
+import os
 import tempfile
 from pathlib import Path
 
@@ -248,9 +249,9 @@ _CUSTOM_CSS = """
 #reference-table { margin-top: 0 !important; }
 """
 
-with gr.Blocks(title="Cargo Inspection AI Demo") as demo:
+with gr.Blocks(title="Security Screening AI") as demo:
     gr.Markdown(
-        f"# {_bl('Cargo Inspection AI Demo <strong>(Research Purpose Only)</strong>', 'Cargo Inspection AI デモ<strong>（研究目的限定）</strong>')}\n\n"
+        f"# {_bl('Security Screening AI <strong>(Research Purpose Only)</strong>', 'セキュリティスクリーニングAI<strong>（研究目的限定）</strong>')}\n\n"
         + _bl(
             "Upload an X-ray image to see the primary verdict (solo RF-DETR Nano) alongside every "
             "solo/ensemble reference result at once. Uploaded images are deleted from the server "
@@ -289,4 +290,15 @@ with gr.Blocks(title="Cargo Inspection AI Demo") as demo:
     )
 
 if __name__ == "__main__":
-    demo.launch(theme=_THEME, css=_CUSTOM_CSS)
+    # server_name="0.0.0.0" + PORT環境変数の尊重は、コンテナ実行(Cloud Run/Container Apps/
+    # Fargate等)がどのクラウドでもポート待受を要求する共通仕様のため。ローカル実行時は
+    # PORT未設定なら8080にフォールバックし、挙動は変わらない。
+    demo.launch(
+        server_name="0.0.0.0",
+        server_port=int(os.environ.get("PORT", 8080)),
+        theme=_THEME,
+        css=_CUSTOM_CSS,
+        # Gradio 6ではlaunch(show_api=False)が廃止され、footer_linksに置き換わった。
+        # "api"を除外することでAPI機能自体は維持したまま「Use via API」表示のみ隠す。
+        footer_links=["gradio", "settings"],
+    )

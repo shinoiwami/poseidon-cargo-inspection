@@ -1,5 +1,7 @@
 # poseidon-cargo-inspection
 
+*[English](README.en.md)*
+
 POSEIDON 構想 1Q 実行（案 A: Cargo Inspection AI）のプロトタイプ実装。
 
 コンテナ X 線画像 + CCTV 画像 + センサデータをマルチモーダル AI で統合解析し、
@@ -12,6 +14,30 @@ POSEIDON 構想 1Q 実行（案 A: Cargo Inspection AI）のプロトタイプ�
 学習しており、**研究・学術目的以外での使用・再配布はできない**。依存
 モデル・データセットごとのライセンス詳細は [NOTICE.md](NOTICE.md) を参照。
 
+## 含まれていないもの・自分で再現するには
+
+CLCXray（学術目的限定ライセンス）に由来する以下は、本リポジトリに含めていない
+（現在・過去いずれのコミットにも含まれていない）。
+
+- CLCXray の画像・アノテーション本体（`xray_train/`, `xray_samples/`）
+- CLCXray でファインチューニング済みのモデル重み（`xray_train_runs/**/*.pt`,
+  `*.pth`。学習過程の統計グラフ・設定・ログのみ含めている）
+
+これらなしでも上記セットアップの通り動かせるが、その場合は事前学習済みの汎用
+モデル（YOLO26s 等、初回実行時に自動ダウンロード）がそのまま使われ、X 線画像に
+特化した検出精度（[docs/model_comparison.md](docs/model_comparison.md) 参照）は
+再現できない。
+
+CLCXray でのファインチューニングまで再現する場合:
+
+1. [CLCXray 公式](https://github.com/GreysonPhoenix/CLCXray)から画像・アノテー
+   ションを取得する（学術目的限定ライセンスへの同意が必要）。実際に使った取得元・
+   取得記録は [docs/data_sources.md](docs/data_sources.md) を参照
+2. `scripts/finetune_yolo.py` / `scripts/finetune_rfdetr.py` /
+   `scripts/finetune_faster_rcnn.py` でバックエンドごとに学習する
+3. 生成された重みは CLCXray のライセンスを引き継ぎ、研究・学術目的限定となる
+   （[NOTICE.md](NOTICE.md) 参照）。再配布はできない
+
 ## 現状（最低限の機能）
 
 ローカルに置いたサンプル画像を検査し、画像内の物体を識別して、検査結果を
@@ -20,8 +46,9 @@ JSON ファイルに書き出す最小構成。物体検出は複数バックエ
 比較用に [Ultralytics YOLO](https://github.com/ultralytics/ultralytics)（YOLO26系）
 も `--backend yolo` で選べる。選定理由は
 [docs/model_selection.md](docs/model_selection.md)、実測比較は
-[docs/model_comparison.md](docs/model_comparison.md) を参照。まだ独自の
-X 線データでの学習は行っていない。
+[docs/model_comparison.md](docs/model_comparison.md) を参照。CLCXray データで
+ファインチューニング済みだが、その重み自体は本リポジトリに含めていない
+（詳細は下記「含まれていないもの・自分で再現するには」）。
 
 構成上のポイントは以下 2 つで、いずれもコード変更ではなく `config/` 配下の
 YAML ファイル編集だけで更新できる。

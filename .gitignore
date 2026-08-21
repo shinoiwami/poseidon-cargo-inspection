@@ -5,6 +5,9 @@ __pycache__/
 venv/
 *.egg-info/
 
+# Installer build output (multi-GB tar image, never commit)
+installer/dist/
+
 # Data / models (large, keep out of git)
 data/
 *.pt

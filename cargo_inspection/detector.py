@@ -157,7 +157,12 @@ class FasterRcnnDetector:
 
         if checkpoint_path is not None:
             class_names = json.loads(Path(classes_path).read_text(encoding="utf-8"))
-            model = fasterrcnn_resnet50_fpn(weights=None, box_score_thresh=confidence_threshold)
+            # weights_backbone=None: ImageNetの事前学習済みバックボーンは、この直後に
+            # ファインチューニング済みcheckpointで上書きされるため無駄なダウンロードになる。
+            # オフライン動作（ネットワークなし環境でのデモ）のためにも省略する。
+            model = fasterrcnn_resnet50_fpn(
+                weights=None, weights_backbone=None, box_score_thresh=confidence_threshold
+            )
             in_features = model.roi_heads.box_predictor.cls_score.in_features
             model.roi_heads.box_predictor = FastRCNNPredictor(in_features, len(class_names) + 1)
             model.load_state_dict(torch.load(checkpoint_path, map_location="cpu"))

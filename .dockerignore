@@ -1,0 +1,35 @@
+.git/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 学習/検証データ本体（CLCXray、academic-only）。イメージに含めない。
+xray_train/
+xray_samples/
+xray_train_staging_*/
+
+# 学習成果物のうち、重み以外（学習曲線・train_batch*.jpg等の可視化画像を含む）。
+# 必要な重みファイルはDockerfile側で個別にCOPYする。
+xray_train_runs/**/*.jpg
+xray_train_runs/**/*.png
+xray_train_runs/**/*.csv
+xray_train_runs/**/*.json
+xray_train_runs/**/*.yaml
+xray_train_runs/**/events.out.tfevents.*
+xray_train_runs/**/checkpoint_[0-9]*.ckpt
+xray_train_runs/**/last*.ckpt
+xray_train_runs/**/last*.pth
+xray_train_runs/**/checkpoint_best_ema.pth
+xray_train_runs/**/checkpoint_best_total.pth
+xray_train_runs/final200_yolo26m/
+xray_train_runs/final200_rfdetr_small/
+
+docs/experiments/*.json
+results/
+*.docx
+*.pptx
+*.xlsx
+
+# 上の*.jsonルールに巻き込まれるが、Dockerfileが明示的にCOPYする必要ファイル。
+!xray_train_runs/final200_faster_rcnn/classes.json

@@ -1,0 +1,38 @@
+# gcloud run deploy --source は、既定では.gitignoreの除外ルールも引き継いでしまう
+# （.gitignoreは*.pt/*.pthを除外しており、これがそのまま学習済み重み一式の
+# アップロード漏れの原因になった）。このファイルを明示的に置くことでその挙動を
+# 上書きし、.gitignoreを継承せず、以下のルールだけを使う。
+
+.git/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 学習/検証データ本体（CLCXray、academic-only）。イメージに含めない。
+xray_train/
+xray_samples/
+xray_train_staging_*/
+
+# 学習成果物のうち、重み以外（学習曲線・train_batch*.jpg等の可視化画像を含む）。
+# 必要な重みファイルはDockerfile側で個別にCOPYする。
+xray_train_runs/**/*.jpg
+xray_train_runs/**/*.png
+xray_train_runs/**/*.csv
+xray_train_runs/**/*.yaml
+xray_train_runs/**/events.out.tfevents.*
+xray_train_runs/**/checkpoint_[0-9]*.ckpt
+xray_train_runs/**/last*.ckpt
+xray_train_runs/**/last*.pth
+xray_train_runs/**/checkpoint_best_ema.pth
+xray_train_runs/**/checkpoint_best_total.pth
+xray_train_runs/**/training_config.json
+xray_train_runs/**/hparams.yaml
+xray_train_runs/final200_yolo26m/
+xray_train_runs/final200_rfdetr_small/
+
+docs/experiments/*.json
+results/
+*.docx
+*.pptx
+*.xlsx
